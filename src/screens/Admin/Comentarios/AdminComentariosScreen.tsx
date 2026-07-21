@@ -153,55 +153,55 @@ export const AdminComentariosScreen = ({ navigation }: any) => {
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: Colors.background },
-  loadingContainer: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: Colors.background },
+  container: { flex: 1, backgroundColor: Colors.background }, // Ocupa toda la pantalla; fondo del contenedor principal
+  loadingContainer: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: Colors.background }, // Centra el spinner; fondo de la pantalla de carga
   header: {
-    backgroundColor: Colors.admin,
-    padding: Spacing.lg,
-    paddingTop: Spacing.xl,
-    alignItems: 'center',
+    backgroundColor: Colors.admin, // Fondo del encabezado de comentarios
+    padding: Spacing.lg, // Relleno interno del encabezado
+    paddingTop: Spacing.xl, // Relleno superior extra del encabezado
+    alignItems: 'center', // Centra horizontalmente los hijos del encabezado
   },
-  headerIcon: { fontSize: 40, marginBottom: Spacing.sm },
-  headerTitle: { fontSize: 20, fontWeight: '700', color: Colors.textOnPrimary },
-  headerSub: { fontSize: 14, color: 'rgba(255,255,255,0.8)', marginTop: 4 },
-  list: { padding: Spacing.md },
-  empty: { alignItems: 'center', padding: Spacing.xxl },
-  emptyIcon: { fontSize: 48, marginBottom: Spacing.md },
-  emptyText: { fontSize: 16, color: Colors.textSecondary },
+  headerIcon: { fontSize: 40, marginBottom: Spacing.sm }, // Tamaño del icono del encabezado; margen inferior respecto al título
+  headerTitle: { fontSize: 20, fontWeight: '700', color: Colors.textOnPrimary }, // Tamaño del título; grosor negrita; color sobre fondo admin
+  headerSub: { fontSize: 14, color: 'rgba(255,255,255,0.8)', marginTop: 4 }, // Tamaño del subtítulo con conteo; color blanco semitransparente; separación superior
+  list: { padding: Spacing.md }, // Relleno interno de la lista de comentarios
+  empty: { alignItems: 'center', padding: Spacing.xxl }, // Centra el contenido del estado vacío; relleno grande
+  emptyIcon: { fontSize: 48, marginBottom: Spacing.md }, // Tamaño del icono de vacío; margen inferior
+  emptyText: { fontSize: 16, color: Colors.textSecondary }, // Tamaño del texto de vacío; color secundario
   card: {
-    backgroundColor: Colors.surface,
-    borderRadius: BorderRadius.xl,
-    padding: Spacing.md,
-    marginBottom: Spacing.md,
+    backgroundColor: Colors.surface, // Fondo de cada tarjeta de comentario
+    borderRadius: BorderRadius.xl, // Esquinas redondeadas de la tarjeta
+    padding: Spacing.md, // Relleno interno de la tarjeta
+    marginBottom: Spacing.md, // Margen inferior entre tarjetas
     ...Shadow.md,
   },
   cardHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'flex-start',
-    marginBottom: Spacing.sm,
+    flexDirection: 'row', // Distribuye info de usuario y rating en fila
+    justifyContent: 'space-between', // Separa usuario a izquierda y estrellas a derecha
+    alignItems: 'flex-start', // Alinea ambos al borde superior
+    marginBottom: Spacing.sm, // Margen inferior respecto al cuerpo del comentario
   },
-  userInfo: { flexDirection: 'row', alignItems: 'center', flex: 1 },
+  userInfo: { flexDirection: 'row', alignItems: 'center', flex: 1 }, // Fila con avatar y nombre de usuario; ocupa espacio disponible
   userAvatar: {
-    width: 36, height: 36, borderRadius: 18,
-    backgroundColor: Colors.primary, color: Colors.textOnPrimary,
-    textAlign: 'center', lineHeight: 36, fontSize: 16, fontWeight: '600',
-    marginRight: Spacing.sm, overflow: 'hidden',
+    width: 36, height: 36, borderRadius: 18, // Tamaño del círculo del avatar; mitad para círculo perfecto
+    backgroundColor: Colors.primary, color: Colors.textOnPrimary, // Fondo primario; texto blanco para la inicial
+    textAlign: 'center', lineHeight: 36, fontSize: 16, fontWeight: '600', // Centra la inicial; altura de línea igual al alto; tamaño y grosor
+    marginRight: Spacing.sm, overflow: 'hidden', // Separación derecha; oculta contenido que sobresalga
   },
-  userName: { fontSize: 15, fontWeight: '600', color: Colors.text },
-  lugarName: { fontSize: 12, color: Colors.textSecondary, marginTop: 2 },
-  ratingBadge: { flexDirection: 'row' },
-  miniStar: { fontSize: 16, color: Colors.rating, marginLeft: 1 },
-  comentario: { fontSize: 14, color: Colors.text, lineHeight: 20, marginBottom: Spacing.sm },
-  date: { fontSize: 11, color: Colors.textLight, marginBottom: Spacing.sm },
-  actions: { flexDirection: 'row', gap: Spacing.sm },
+  userName: { fontSize: 15, fontWeight: '600', color: Colors.text }, // Tamaño del nombre del usuario; grosor seminegrita; color principal
+  lugarName: { fontSize: 12, color: Colors.textSecondary, marginTop: 2 }, // Tamaño del nombre del lugar; color secundario; separación superior
+  ratingBadge: { flexDirection: 'row' }, // Fila para las estrellas de calificación
+  miniStar: { fontSize: 16, color: Colors.rating, marginLeft: 1 }, // Tamaño de cada estrella; color de calificación; separación izquierda entre estrellas
+  comentario: { fontSize: 14, color: Colors.text, lineHeight: 20, marginBottom: Spacing.sm }, // Tamaño del texto del comentario; color principal; altura de línea para legibilidad; margen inferior
+  date: { fontSize: 11, color: Colors.textLight, marginBottom: Spacing.sm }, // Tamaño de la fecha; color claro; margen inferior
+  actions: { flexDirection: 'row', gap: Spacing.sm }, // Distribuye botones aprobar/rechazar en fila; espacio entre ellos
   btn: {
-    flex: 1,
-    borderRadius: BorderRadius.md,
-    paddingVertical: Spacing.sm + 2,
-    alignItems: 'center',
+    flex: 1, // Cada botón ocupa la mitad del ancho disponible
+    borderRadius: BorderRadius.md, // Esquinas redondeadas del botón
+    paddingVertical: Spacing.sm + 2, // Relleno vertical del botón
+    alignItems: 'center', // Centra el texto horizontalmente
   },
-  btnApprove: { backgroundColor: Colors.success },
-  btnReject: { backgroundColor: Colors.error },
-  btnText: { color: Colors.textOnPrimary, fontSize: 14, fontWeight: '600' },
+  btnApprove: { backgroundColor: Colors.success }, // Fondo verde del botón aprobar
+  btnReject: { backgroundColor: Colors.error }, // Fondo rojo del botón rechazar
+  btnText: { color: Colors.textOnPrimary, fontSize: 14, fontWeight: '600' }, // Color del texto del botón; tamaño; grosor seminegrita
 });

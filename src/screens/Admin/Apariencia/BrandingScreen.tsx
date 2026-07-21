@@ -164,61 +164,180 @@ export const BrandingScreen = () => {
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: Colors.background },
-  centerContent: { flex: 1, justifyContent: 'center', alignItems: 'center' },
-  content: { padding: Spacing.md, paddingBottom: Spacing.xxl },
-  section: {
-    backgroundColor: Colors.surface,
-    borderRadius: BorderRadius.lg,
+  container: {
+    // Ocupa todo el espacio vertical disponible
+    flex: 1,
+    // Color de fondo de la pantalla de branding
+    backgroundColor: Colors.background,
+  },
+  centerContent: {
+    // Ocupa todo el espacio disponible
+    flex: 1,
+    // Centra verticalmente el contenido
+    justifyContent: 'center',
+    // Centra horizontalmente el contenido
+    alignItems: 'center',
+  },
+  content: {
+    // Espaciado interno del contenido del scroll
     padding: Spacing.md,
+    // Espacio extra al final del scroll
+    paddingBottom: Spacing.xxl,
+  },
+  section: {
+    // Color de fondo de cada sección de branding
+    backgroundColor: Colors.surface,
+    // Bordes redondeados grandes de la sección
+    borderRadius: BorderRadius.lg,
+    // Espaciado interno de la sección
+    padding: Spacing.md,
+    // Margen inferior entre secciones
     marginBottom: Spacing.md,
+    // Sombra suave alrededor de la sección
     ...Shadow.sm,
   },
-  sectionTitle: { fontSize: 18, fontWeight: '600', color: Colors.text, marginBottom: Spacing.md },
-  label: { fontSize: 14, fontWeight: '500', color: Colors.textSecondary, marginBottom: Spacing.xs, marginTop: Spacing.sm },
-  input: {
-    borderWidth: 1,
-    borderColor: Colors.border,
-    borderRadius: BorderRadius.md,
-    padding: Spacing.sm + 4,
-    fontSize: 15,
+  sectionTitle: {
+    // Tamaño del título de cada sección
+    fontSize: 18,
+    // Grosor seminegrita del título de sección
+    fontWeight: '600',
+    // Color del texto del título
     color: Colors.text,
+    // Margen inferior para separar título del contenido
+    marginBottom: Spacing.md,
+  },
+  label: {
+    // Tamaño de las etiquetas de los campos de texto
+    fontSize: 14,
+    // Grosor mediano de las etiquetas
+    fontWeight: '500',
+    // Color de las etiquetas de formulario
+    color: Colors.textSecondary,
+    // Margen inferior para separar etiqueta del input
+    marginBottom: Spacing.xs,
+    // Margen superior para separar grupos de campos
+    marginTop: Spacing.sm,
+  },
+  input: {
+    // Ancho del borde de los campos de texto
+    borderWidth: 1,
+    // Color del borde de los inputs
+    borderColor: Colors.border,
+    // Bordes redondeados de los inputs
+    borderRadius: BorderRadius.md,
+    // Espaciado interno de los inputs
+    padding: Spacing.sm + 4,
+    // Tamaño de la fuente en los inputs
+    fontSize: 15,
+    // Color del texto dentro de los inputs
+    color: Colors.text,
+    // Color de fondo de los inputs
     backgroundColor: Colors.background,
   },
   brandingRow: {
+    // Muestra etiqueta y valor en fila horizontal
     flexDirection: 'row',
+    // Empuja el valor al extremo derecho
     justifyContent: 'space-between',
+    // Centra verticalmente etiqueta y selector
     alignItems: 'center',
+    // Espaciado vertical interno de cada fila
     paddingVertical: Spacing.sm,
+    // Línea divisoria inferior entre filas
     borderBottomWidth: 1,
+    // Color de la línea divisoria
     borderBottomColor: Colors.divider,
   },
-  brandingLabel: { fontSize: 14, color: Colors.text, flex: 1 },
+  brandingLabel: {
+    // Tamaño del texto del nombre del recurso
+    fontSize: 14,
+    // Color del texto de la etiqueta de branding
+    color: Colors.text,
+    // Ocupa el espacio disponible a la izquierda
+    flex: 1,
+  },
   brandingValue: {
+    // Color de fondo del selector de recurso
     backgroundColor: Colors.background,
+    // Bordes redondeados del área de valor
     borderRadius: BorderRadius.md,
+    // Espaciado interno del área de valor
     padding: Spacing.sm,
+    // Ancho mínimo para el área seleccionable
     minWidth: 120,
+    // Centra el contenido horizontalmente
     alignItems: 'center',
   },
-  brandingPreview: { flexDirection: 'row', alignItems: 'center', gap: Spacing.sm },
-  brandingName: { fontSize: 12, color: Colors.text, maxWidth: 80 },
-  brandingPlaceholder: { fontSize: 13, color: Colors.textLight },
+  brandingPreview: {
+    // Muestra la vista previa y el nombre en fila
+    flexDirection: 'row',
+    // Centra verticalmente el recurso y su nombre
+    alignItems: 'center',
+    // Espacio entre la previsualización y el nombre
+    gap: Spacing.sm,
+  },
+  brandingName: {
+    // Tamaño pequeño del nombre del recurso
+    fontSize: 12,
+    // Color del nombre del recurso seleccionado
+    color: Colors.text,
+    // Ancho máximo para truncar nombres largos
+    maxWidth: 80,
+  },
+  brandingPlaceholder: {
+    // Tamaño del texto placeholder "Seleccionar"
+    fontSize: 13,
+    // Color claro del placeholder
+    color: Colors.textLight,
+  },
   preview: {
+    // Color de fondo primario de la vista previa
     backgroundColor: Colors.primary,
+    // Bordes redondeados de la vista previa
     borderRadius: BorderRadius.lg,
+    // Espaciado interno grande de la vista previa
     padding: Spacing.lg,
+    // Centra el contenido de la vista previa
     alignItems: 'center',
   },
-  previewAppName: { fontSize: 24, fontWeight: 'bold', color: Colors.textOnPrimary },
-  previewSlogan: { fontSize: 14, color: 'rgba(255,255,255,0.8)', marginTop: Spacing.xs },
+  previewAppName: {
+    // Tamaño grande del nombre de la app en previsualización
+    fontSize: 24,
+    // Grosor negrita del nombre de la app
+    fontWeight: 'bold',
+    // Color blanco del texto sobre fondo primario
+    color: Colors.textOnPrimary,
+  },
+  previewSlogan: {
+    // Tamaño del eslogan en la vista previa
+    fontSize: 14,
+    // Color blanco semitransparente del eslogan
+    color: 'rgba(255,255,255,0.8)',
+    // Margen superior para separar del nombre de la app
+    marginTop: Spacing.xs,
+  },
   saveBtn: {
+    // Color verde de fondo del botón de guardar
     backgroundColor: Colors.success,
+    // Espaciado interno generoso del botón
     padding: Spacing.sm + 6,
+    // Bordes grandes redondeados del botón
     borderRadius: BorderRadius.lg,
+    // Centra el texto horizontalmente
     alignItems: 'center',
+    // Margen superior para separar de la última sección
     marginTop: Spacing.md,
   },
-  saveBtnDisabled: { opacity: 0.7 },
-  saveBtnText: { color: Colors.textOnPrimary, fontSize: 16, fontWeight: '600' },
+  saveBtnDisabled: {
+    // Reduce opacidad cuando el botón está deshabilitado
+    opacity: 0.7,
+  },
+  saveBtnText: {
+    // Color del texto del botón de guardar
+    color: Colors.textOnPrimary,
+    // Tamaño de la fuente del botón de guardar
+    fontSize: 16,
+    // Grosor seminegrita del texto del botón
+    fontWeight: '600',
+  },
 });

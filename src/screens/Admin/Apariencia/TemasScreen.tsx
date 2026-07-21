@@ -159,93 +159,256 @@ export const TemasScreen = () => {
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: Colors.background },
-  centerContent: { flex: 1, justifyContent: 'center', alignItems: 'center' },
-  content: { padding: Spacing.md, paddingBottom: Spacing.xxl },
-  section: {
-    backgroundColor: Colors.surface,
-    borderRadius: BorderRadius.lg,
+  container: {
+    // Ocupa todo el espacio vertical disponible
+    flex: 1,
+    // Color de fondo de la pantalla de temas
+    backgroundColor: Colors.background,
+  },
+  centerContent: {
+    // Ocupa todo el espacio disponible
+    flex: 1,
+    // Centra verticalmente el contenido
+    justifyContent: 'center',
+    // Centra horizontalmente el contenido
+    alignItems: 'center',
+  },
+  content: {
+    // Espaciado interno del scroll
     padding: Spacing.md,
+    // Espacio extra al final del scroll
+    paddingBottom: Spacing.xxl,
+  },
+  section: {
+    // Color de fondo de cada tarjeta de sección
+    backgroundColor: Colors.surface,
+    // Bordes redondeados grandes de la sección
+    borderRadius: BorderRadius.lg,
+    // Espaciado interno de la sección
+    padding: Spacing.md,
+    // Margen inferior entre secciones
     marginBottom: Spacing.md,
+    // Sombra suave alrededor de la sección
     ...Shadow.sm,
   },
-  sectionTitle: { fontSize: 18, fontWeight: '600', color: Colors.text, marginBottom: Spacing.md },
-  modeRow: { flexDirection: 'row', gap: Spacing.sm },
+  sectionTitle: {
+    // Tamaño del título de cada sección
+    fontSize: 18,
+    // Grosor seminegrita del título
+    fontWeight: '600',
+    // Color del texto del título
+    color: Colors.text,
+    // Margen inferior para separar título del contenido
+    marginBottom: Spacing.md,
+  },
+  modeRow: {
+    // Muestra los botones de modo claro/oscuro en fila
+    flexDirection: 'row',
+    // Espacio entre los dos botones de modo
+    gap: Spacing.sm,
+  },
   modeBtn: {
+    // Cada botón ocupa la mitad del ancho disponible
     flex: 1,
+    // Espaciado interno de los botones de modo
     padding: Spacing.sm + 4,
+    // Bordes redondeados de los botones de modo
     borderRadius: BorderRadius.md,
+    // Ancho del borde del botón de modo
     borderWidth: 1,
+    // Color del borde del botón de modo
     borderColor: Colors.border,
+    // Centra el texto dentro del botón
     alignItems: 'center',
   },
-  modeBtnActive: { backgroundColor: Colors.admin, borderColor: Colors.admin },
-  modeBtnText: { fontSize: 15, color: Colors.textSecondary },
-  modeBtnTextActive: { color: Colors.textOnPrimary, fontWeight: '600' },
+  modeBtnActive: {
+    // Color de fondo del botón de modo seleccionado
+    backgroundColor: Colors.admin,
+    // Color del borde del botón activo
+    borderColor: Colors.admin,
+  },
+  modeBtnText: {
+    // Tamaño del texto de los botones de modo
+    fontSize: 15,
+    // Color del texto del botón no seleccionado
+    color: Colors.textSecondary,
+  },
+  modeBtnTextActive: {
+    // Color del texto del botón de modo activo
+    color: Colors.textOnPrimary,
+    // Grosor seminegrita para el modo activo
+    fontWeight: '600',
+  },
   colorRow: {
+    // Muestra el círculo, nombre e input en fila
     flexDirection: 'row',
+    // Centra verticalmente los elementos de color
     alignItems: 'center',
+    // Espacio entre los elementos de la fila
     gap: Spacing.sm,
+    // Margen inferior entre filas de colores
     marginBottom: Spacing.sm,
+    // Espaciado inferior interno de cada fila
     paddingBottom: Spacing.sm,
+    // Línea divisoria entre filas de colores
     borderBottomWidth: 1,
+    // Color de la línea entre colores
     borderBottomColor: Colors.divider,
   },
-  colorDot: { width: 24, height: 24, borderRadius: 12, borderWidth: 1, borderColor: Colors.border },
-  colorLabel: { fontSize: 14, color: Colors.text, flex: 1 },
-  colorInput: {
+  colorDot: {
+    // Ancho del círculo de muestra de color
+    width: 24,
+    // Alto del círculo de muestra de color
+    height: 24,
+    // Hace el círculo perfectamente redondo
+    borderRadius: 12,
+    // Borde alrededor del círculo de color
     borderWidth: 1,
+    // Color del borde del círculo
     borderColor: Colors.border,
-    borderRadius: BorderRadius.md,
-    padding: Spacing.sm,
+  },
+  colorLabel: {
+    // Tamaño del nombre del color
     fontSize: 14,
+    // Color del texto del nombre del color
     color: Colors.text,
+    // Ocupa el espacio restante en la fila
+    flex: 1,
+  },
+  colorInput: {
+    // Ancho del borde del input de color
+    borderWidth: 1,
+    // Color del borde del input de color
+    borderColor: Colors.border,
+    // Bordes redondeados del input de color
+    borderRadius: BorderRadius.md,
+    // Espaciado interno del input de color
+    padding: Spacing.sm,
+    // Tamaño de la fuente del valor hexadecimal
+    fontSize: 14,
+    // Color del texto del código de color
+    color: Colors.text,
+    // Ancho fijo para el input de color
     width: 100,
+    // Centra el texto del código hexadecimal
     textAlign: 'center',
+    // Color de fondo del input de color
     backgroundColor: Colors.background,
   },
   previewCard: {
+    // Bordes redondeados de la tarjeta de previsualización
     borderRadius: BorderRadius.lg,
+    // Oculta el contenido que sobresalga de las esquinas
     overflow: 'hidden',
+    // Borde alrededor de la tarjeta de previsualización
     borderWidth: 1,
+    // Color del borde de la tarjeta de previsualización
     borderColor: Colors.border,
   },
   previewHeader: {
+    // Espaciado interno del header de previsualización
     padding: Spacing.md,
+    // Centra el texto del header horizontalmente
     alignItems: 'center',
   },
-  previewHeaderText: { color: Colors.textOnPrimary, fontSize: 18, fontWeight: 'bold' },
-  previewBody: { padding: Spacing.md, backgroundColor: Colors.background },
+  previewHeaderText: {
+    // Color del texto del header en la previsualización
+    color: Colors.textOnPrimary,
+    // Tamaño del texto del header de previsualización
+    fontSize: 18,
+    // Grosor negrita del texto del header
+    fontWeight: 'bold',
+  },
+  previewBody: {
+    // Espaciado interno del cuerpo de la previsualización
+    padding: Spacing.md,
+    // Color de fondo del cuerpo de la previsualización
+    backgroundColor: Colors.background,
+  },
   previewCardItem: {
+    // Color de fondo de la tarjeta de ejemplo
     backgroundColor: Colors.surface,
+    // Espaciado interno de la tarjeta de ejemplo
     padding: Spacing.md,
+    // Bordes redondeados de la tarjeta de ejemplo
     borderRadius: BorderRadius.md,
+    // Borde izquierdo de color para la tarjeta
     borderLeftWidth: 4,
+    // Margen inferior entre elementos de previsualización
     marginBottom: Spacing.sm,
   },
-  previewCardTitle: { fontSize: 15, fontWeight: '600', color: Colors.text },
-  previewCardDesc: { fontSize: 12, color: Colors.textSecondary, marginTop: 2 },
+  previewCardTitle: {
+    // Tamaño del título de la tarjeta de ejemplo
+    fontSize: 15,
+    // Grosor seminegrita del título de la tarjeta
+    fontWeight: '600',
+    // Color del título de la tarjeta de ejemplo
+    color: Colors.text,
+  },
+  previewCardDesc: {
+    // Tamaño de la descripción de la tarjeta
+    fontSize: 12,
+    // Color secundario de la descripción
+    color: Colors.textSecondary,
+    // Margen superior para separar descripción del título
+    marginTop: 2,
+  },
   previewButton: {
+    // Espaciado interno de los botones de previsualización
     padding: Spacing.sm + 2,
+    // Bordes redondeados de los botones de ejemplo
     borderRadius: BorderRadius.md,
+    // Centra el texto dentro del botón
     alignItems: 'center',
+    // Margen inferior entre botones de ejemplo
     marginBottom: Spacing.sm,
   },
-  previewButtonText: { color: Colors.textOnPrimary, fontWeight: '600', fontSize: 14 },
+  previewButtonText: {
+    // Color del texto de los botones de previsualización
+    color: Colors.textOnPrimary,
+    // Grosor seminegrita del texto del botón
+    fontWeight: '600',
+    // Tamaño de la fuente del botón de ejemplo
+    fontSize: 14,
+  },
   previewTab: {
+    // Espaciado interno de la barra de pestañas
     padding: Spacing.sm,
+    // Centra el texto de las pestañas
     alignItems: 'center',
+    // Línea superior separadora de la barra de pestañas
     borderTopWidth: 1,
+    // Color de la línea superior de la barra
     borderTopColor: Colors.divider,
   },
-  previewTabText: { fontSize: 11, color: Colors.textSecondary },
+  previewTabText: {
+    // Tamaño pequeño del texto de las pestañas
+    fontSize: 11,
+    // Color secundario del texto de pestañas
+    color: Colors.textSecondary,
+  },
   saveBtn: {
+    // Color verde de fondo del botón de guardar
     backgroundColor: Colors.success,
+    // Espaciado interno generoso del botón
     padding: Spacing.sm + 6,
+    // Bordes grandes redondeados del botón
     borderRadius: BorderRadius.lg,
+    // Centra el texto horizontalmente
     alignItems: 'center',
+    // Margen superior para separar de la previsualización
     marginTop: Spacing.md,
   },
-  saveBtnDisabled: { opacity: 0.7 },
-  saveBtnText: { color: Colors.textOnPrimary, fontSize: 16, fontWeight: '600' },
+  saveBtnDisabled: {
+    // Reduce opacidad cuando el botón está deshabilitado
+    opacity: 0.7,
+  },
+  saveBtnText: {
+    // Color del texto del botón de guardar
+    color: Colors.textOnPrimary,
+    // Tamaño de la fuente del botón de guardar
+    fontSize: 16,
+    // Grosor seminegrita del texto del botón
+    fontWeight: '600',
+  },
 });

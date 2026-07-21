@@ -216,98 +216,174 @@ export const HomeScreen = ({ navigation }: any) => {
 };
 
 const styles = StyleSheet.create({
+  // Expansión y fondo del contenedor principal del Home
   container: { flex: 1, backgroundColor: Colors.background },
   header: {
+    // Fondo del encabezado del Home
     backgroundColor: Colors.primary,
+    // Relleno interno del encabezado
     padding: Spacing.lg,
+    // Relleno superior del encabezado
     paddingTop: Spacing.xxl,
+    // Relleno inferior del encabezado
     paddingBottom: Spacing.xl,
+    // Centra horizontalmente los elementos del encabezado
     alignItems: 'center',
   },
+  // Ancho, alto y margen inferior del logo
   logo: { width: 80, height: 80, marginBottom: Spacing.sm },
+  // Tamaño y color del texto de bienvenida
   greeting: { fontSize: 16, color: 'rgba(255,255,255,0.9)' },
+  // Tamaño, peso, color y margen del nombre de la app
   appName: { fontSize: 34, fontWeight: 'bold', color: Colors.textOnPrimary, marginTop: 2 },
+  // Tamaño, color y margen del eslogan
   subtitle: { fontSize: 14, color: 'rgba(255,255,255,0.7)', marginTop: Spacing.xs },
+  // Relleno de cada sección de contenido
   section: { padding: Spacing.md, paddingTop: Spacing.lg },
+  // Tamaño, peso, color y margen del título de sección
   sectionTitle: { fontSize: 20, fontWeight: '700', color: Colors.text, marginBottom: Spacing.md },
+  // Relleno inferior del scroll horizontal de exploración
   exploreScroll: { paddingBottom: Spacing.sm },
   optionCard: {
+    // Fondo de la tarjeta de opción de exploración
     backgroundColor: Colors.surface,
+    // Esquinas redondeadas de la tarjeta de exploración
     borderRadius: BorderRadius.xl,
+    // Relleno interno de la tarjeta de exploración
     padding: Spacing.md,
+    // Margen derecho entre tarjetas de exploración
     marginRight: Spacing.sm,
+    // Ancho fijo de la tarjeta de exploración
     width: 200,
+    // Sombra de la tarjeta de exploración
     ...Shadow.md,
   },
   optionIconWrap: {
+    // Ancho del contenedor del ícono de opción
     width: 48,
+    // Alto del contenedor del ícono de opción
     height: 48,
+    // Esquinas redondeadas del contenedor del ícono
     borderRadius: 24,
+    // Fondo semitransparente del contenedor del ícono
     backgroundColor: Colors.primary + '15',
+    // Centra verticalmente el ícono
     justifyContent: 'center',
+    // Centra horizontalmente el ícono
     alignItems: 'center',
+    // Margen inferior del contenedor del ícono
     marginBottom: Spacing.sm,
   },
+  // Tamaño del ícono de opción
   optionIcon: { fontSize: 24 },
+  // Tamaño, peso, color y margen del título de opción
   optionTitle: { fontSize: 15, fontWeight: '600', color: Colors.text, marginBottom: 4 },
+  // Tamaño y color de la descripción de opción
   optionDesc: { fontSize: 12, color: Colors.textSecondary },
+  // Espaciado y centrado del indicador de carga
   popularLoading: { padding: Spacing.xl, alignItems: 'center' },
   popularEmpty: {
+    // Fondo del estado vacío de populares
     backgroundColor: Colors.surface,
+    // Esquinas redondeadas del estado vacío
     borderRadius: BorderRadius.xl,
+    // Relleno interno del estado vacío
     padding: Spacing.xl,
+    // Centra horizontalmente el contenido del estado vacío
     alignItems: 'center',
+    // Sombra del estado vacío
     ...Shadow.sm,
   },
+  // Tamaño y margen del ícono de estado vacío
   popularEmptyIcon: { fontSize: 48, marginBottom: Spacing.sm },
+  // Tamaño y color del texto de estado vacío
   popularEmptyText: { fontSize: 16, color: Colors.textSecondary },
   popularCard: {
+    // Fondo de la tarjeta de lugar popular
     backgroundColor: Colors.surface,
+    // Esquinas redondeadas de la tarjeta popular
     borderRadius: BorderRadius.xl,
+    // Relleno interno de la tarjeta popular
     padding: Spacing.md,
+    // Margen inferior entre tarjetas populares
     marginBottom: Spacing.sm,
+    // Dirección horizontal para ícono y texto
     flexDirection: 'row',
+    // Centra verticalmente el contenido
     alignItems: 'center',
+    // Sombra de la tarjeta popular
     ...Shadow.sm,
   },
+  // Expansión del contenedor de información popular
   popularInfo: { flex: 1 },
+  // Tamaño, peso y color del nombre popular
   popularName: { fontSize: 16, fontWeight: '600', color: Colors.text },
+  // Tamaño, color, margen y capitalización del tipo popular
   popularTipo: { fontSize: 12, color: Colors.primary, marginTop: 2, textTransform: 'capitalize' },
   popularRating: {
+    // Dirección horizontal del contenedor de rating
     flexDirection: 'row',
+    // Centra verticalmente el ícono y texto de rating
     alignItems: 'center',
+    // Fondo del contenedor de rating
     backgroundColor: '#FFF8E1',
+    // Relleno horizontal del contenedor de rating
     paddingHorizontal: Spacing.sm,
+    // Relleno vertical del contenedor de rating
     paddingVertical: 4,
+    // Esquinas redondeadas del contenedor de rating
     borderRadius: BorderRadius.sm,
   },
+  // Tamaño y margen del ícono de rating
   popularRatingIcon: { fontSize: 14, marginRight: 2 },
+  // Tamaño, peso y color del texto de rating
   popularRatingText: { fontSize: 14, fontWeight: '600', color: Colors.rating },
+  // Alto, bordes redondeados y sombra del contenedor del mapa
   mapContainer: { height: 250, borderRadius: BorderRadius.xl, overflow: 'hidden', ...Shadow.md },
+  // Expansión del mapa para llenar su contenedor
   map: { flex: 1 },
   marker: {
+    // Ancho del marcador personalizado
     width: 36,
+    // Alto del marcador personalizado
     height: 36,
+    // Esquinas redondeadas del marcador (círculo)
     borderRadius: 18,
+    // Centra verticalmente el ícono dentro del marcador
     justifyContent: 'center',
+    // Centra horizontalmente el ícono dentro del marcador
     alignItems: 'center',
+    // Ancho del borde del marcador
     borderWidth: 2,
+    // Color del borde del marcador
     borderColor: '#FFFFFF',
   },
+  // Tamaño del ícono dentro del marcador
   markerIcon: { fontSize: 16 },
   mapFilterRow: {
+    // Dirección horizontal de los chips de filtro
     flexDirection: 'row',
+    // Espaciado entre chips de filtro
     gap: Spacing.xs,
+    // Margen inferior de la fila de filtros
     marginBottom: Spacing.sm,
   },
   mapFilterChip: {
+    // Relleno horizontal del chip de filtro
     paddingHorizontal: Spacing.md,
+    // Relleno vertical del chip de filtro
     paddingVertical: Spacing.xs + 2,
+    // Esquinas redondeadas del chip de filtro
     borderRadius: BorderRadius.round,
+    // Ancho del borde del chip de filtro
     borderWidth: 1,
+    // Color del borde del chip de filtro
     borderColor: Colors.border,
   },
+  // Fondo y borde del chip de filtro activo
   mapFilterChipActive: { backgroundColor: Colors.primary, borderColor: Colors.primary },
+  // Tamaño y color del texto del chip de filtro
   mapFilterText: { fontSize: 13, color: Colors.textSecondary },
+  // Color y peso del texto del chip de filtro activo
   mapFilterTextActive: { color: Colors.textOnPrimary, fontWeight: '600' },
 });

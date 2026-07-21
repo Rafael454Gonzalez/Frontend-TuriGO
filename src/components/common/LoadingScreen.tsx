@@ -48,14 +48,19 @@ export const LoadingScreen = ({ message }: { message?: string }) => {
 };
 
 const styles = StyleSheet.create({
+  // Contenedor principal que ocupa toda la pantalla con contenido centrado y fondo de la app
   container: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
     backgroundColor: Colors.background,
   },
+  // Nombre de la app con tamaño grande, negrita, color primario y margen inferior
   appName: { fontSize: 36, fontWeight: 'bold', color: Colors.primary, marginBottom: Spacing.xs },
+  // Eslogan debajo del nombre con tamaño mediano, color secundario y margen inferior generoso
   subtitle: { fontSize: 16, color: Colors.textSecondary, marginBottom: Spacing.xl },
+  // Separación superior del indicador de carga
   spinner: { marginTop: Spacing.md },
+  // Mensaje opcional debajo del spinner con tamaño pequeño, color claro y margen superior
   message: { fontSize: 14, color: Colors.textLight, marginTop: Spacing.md },
 });

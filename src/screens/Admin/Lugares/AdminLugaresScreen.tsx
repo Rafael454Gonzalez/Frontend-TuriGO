@@ -374,119 +374,119 @@ export const AdminLugaresScreen = () => {
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: Colors.background },
-  loadingContainer: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: Colors.background },
+  container: { flex: 1, backgroundColor: Colors.background }, // Ocupa toda la pantalla; fondo del contenedor principal
+  loadingContainer: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: Colors.background }, // Centra el spinner; fondo de la pantalla de carga
   addButton: {
-    backgroundColor: Colors.primary,
-    margin: Spacing.md,
-    padding: Spacing.sm + 4,
-    borderRadius: BorderRadius.lg,
-    alignItems: 'center',
+    backgroundColor: Colors.primary, // Fondo del botón "Nuevo Lugar"
+    margin: Spacing.md, // Margen exterior del botón
+    padding: Spacing.sm + 4, // Relleno interno del botón
+    borderRadius: BorderRadius.lg, // Esquinas redondeadas del botón
+    alignItems: 'center', // Centra el texto horizontalmente
   },
-  addButtonText: { color: Colors.textOnPrimary, fontSize: 16, fontWeight: '600' },
+  addButtonText: { color: Colors.textOnPrimary, fontSize: 16, fontWeight: '600' }, // Color del texto del botón; tamaño; grosor seminegrita
   form: {
-    backgroundColor: Colors.surface,
-    margin: Spacing.md,
-    padding: Spacing.md,
-    borderRadius: BorderRadius.lg,
+    backgroundColor: Colors.surface, // Fondo del formulario desplegable
+    margin: Spacing.md, // Margen exterior del formulario
+    padding: Spacing.md, // Relleno interno del formulario
+    borderRadius: BorderRadius.lg, // Esquinas redondeadas del formulario
     ...Shadow.sm,
   },
   input: {
-    borderWidth: 1,
-    borderColor: Colors.border,
-    borderRadius: BorderRadius.md,
-    padding: Spacing.sm + 4,
-    marginBottom: Spacing.sm,
-    fontSize: 16,
+    borderWidth: 1, // Grosor del borde del campo de texto
+    borderColor: Colors.border, // Color del borde del campo
+    borderRadius: BorderRadius.md, // Esquinas redondeadas del campo
+    padding: Spacing.sm + 4, // Relleno interno del campo
+    marginBottom: Spacing.sm, // Margen inferior entre campos
+    fontSize: 16, // Tamaño del texto dentro del campo
   },
-  row: { flexDirection: 'row', marginBottom: 0 },
-  label: { fontSize: 14, fontWeight: '500', color: Colors.textSecondary, marginBottom: Spacing.sm },
+  row: { flexDirection: 'row', marginBottom: 0 }, // Distribuye dos campos en la misma fila; sin margen inferior extra
+  label: { fontSize: 14, fontWeight: '500', color: Colors.textSecondary, marginBottom: Spacing.sm }, // Tamaño de la etiqueta del formulario; grosor medio; color secundario; margen inferior
   iconSelector: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    flex: 1,
-    borderWidth: 1,
-    borderColor: Colors.border,
-    borderRadius: BorderRadius.md,
-    padding: Spacing.sm + 4,
+    flexDirection: 'row', // Distribuye previsualización y texto en fila
+    alignItems: 'center', // Centra verticalmente el contenido
+    flex: 1, // Ocupa el espacio disponible en la fila
+    borderWidth: 1, // Grosor del borde del selector
+    borderColor: Colors.border, // Color del borde del selector
+    borderRadius: BorderRadius.md, // Esquinas redondeadas del selector
+    padding: Spacing.sm + 4, // Relleno interno del selector
   },
-  iconSelectorText: { marginLeft: Spacing.sm, fontSize: 15, color: Colors.textSecondary },
+  iconSelectorText: { marginLeft: Spacing.sm, fontSize: 15, color: Colors.textSecondary }, // Separación izquierda del texto; tamaño; color secundario
   portadaRow: {
-    flexDirection: 'row',
-    gap: Spacing.sm,
-    marginBottom: Spacing.md,
-    alignItems: 'center',
+    flexDirection: 'row', // Distribuye selector y botón subir en fila
+    gap: Spacing.sm, // Espacio entre selector y botón subir
+    marginBottom: Spacing.md, // Margen inferior de la fila
+    alignItems: 'center', // Centra verticalmente los elementos
   },
   uploadBtn: {
-    backgroundColor: Colors.admin,
-    paddingHorizontal: Spacing.md,
-    paddingVertical: Spacing.sm + 4,
-    borderRadius: BorderRadius.md,
-    alignItems: 'center',
-    justifyContent: 'center',
-    minWidth: 100,
+    backgroundColor: Colors.admin, // Fondo del botón "Subir imagen"
+    paddingHorizontal: Spacing.md, // Relleno horizontal del botón subir
+    paddingVertical: Spacing.sm + 4, // Relleno vertical del botón subir
+    borderRadius: BorderRadius.md, // Esquinas redondeadas del botón subir
+    alignItems: 'center', // Centra el texto horizontalmente
+    justifyContent: 'center', // Centra el contenido verticalmente
+    minWidth: 100, // Ancho mínimo del botón subir
   },
-  uploadBtnText: { color: Colors.textOnPrimary, fontSize: 13, fontWeight: '600' },
-  tipoPicker: { flexDirection: 'row', gap: Spacing.sm, marginBottom: Spacing.md },
+  uploadBtnText: { color: Colors.textOnPrimary, fontSize: 13, fontWeight: '600' }, // Color del texto del botón subir; tamaño; grosor seminegrita
+  tipoPicker: { flexDirection: 'row', gap: Spacing.sm, marginBottom: Spacing.md }, // Distribuye opciones de tipo en fila; espacio entre ellas; margen inferior
   tipoOption: {
-    flex: 1,
-    padding: Spacing.sm,
-    borderRadius: BorderRadius.md,
-    borderWidth: 1,
-    borderColor: Colors.border,
-    alignItems: 'center',
+    flex: 1, // Cada opción ocupa el mismo ancho
+    padding: Spacing.sm, // Relleno interno del chip de tipo
+    borderRadius: BorderRadius.md, // Esquinas redondeadas del chip
+    borderWidth: 1, // Grosor del borde del chip
+    borderColor: Colors.border, // Color del borde del chip
+    alignItems: 'center', // Centra el texto horizontalmente
   },
-  tipoOptionActive: { backgroundColor: Colors.primary, borderColor: Colors.primary },
-  tipoText: { fontSize: 14, color: Colors.textSecondary, textTransform: 'capitalize' },
-  tipoTextActive: { color: Colors.textOnPrimary },
-  catPicker: { flexDirection: 'row', flexWrap: 'wrap', gap: Spacing.sm, marginBottom: Spacing.md },
+  tipoOptionActive: { backgroundColor: Colors.primary, borderColor: Colors.primary }, // Fondo del chip de tipo seleccionado; borde del chip seleccionado
+  tipoText: { fontSize: 14, color: Colors.textSecondary, textTransform: 'capitalize' }, // Tamaño del texto del tipo; color secundario; capitaliza la primera letra
+  tipoTextActive: { color: Colors.textOnPrimary }, // Color del texto del tipo seleccionado (blanco)
+  catPicker: { flexDirection: 'row', flexWrap: 'wrap', gap: Spacing.sm, marginBottom: Spacing.md }, // Distribuye chips de categoría en fila; permite múltiples filas; espacio entre chips; margen inferior
   catOption: {
-    paddingHorizontal: Spacing.md,
-    paddingVertical: Spacing.sm,
-    borderRadius: BorderRadius.round,
-    borderWidth: 1,
-    borderColor: Colors.border,
+    paddingHorizontal: Spacing.md, // Relleno horizontal del chip de categoría
+    paddingVertical: Spacing.sm, // Relleno vertical del chip
+    borderRadius: BorderRadius.round, // Esquinas totalmente redondeadas (píldora)
+    borderWidth: 1, // Grosor del borde del chip
+    borderColor: Colors.border, // Color del borde del chip
   },
-  catOptionActive: { backgroundColor: Colors.primary, borderColor: Colors.primary },
-  catText: { fontSize: 12, color: Colors.textSecondary },
-  catTextActive: { color: Colors.textOnPrimary },
+  catOptionActive: { backgroundColor: Colors.primary, borderColor: Colors.primary }, // Fondo del chip de categoría seleccionado; borde del chip seleccionado
+  catText: { fontSize: 12, color: Colors.textSecondary }, // Tamaño del texto del chip de categoría; color secundario
+  catTextActive: { color: Colors.textOnPrimary }, // Color del texto del chip de categoría seleccionado
   saveButton: {
-    backgroundColor: Colors.success,
-    padding: Spacing.sm + 4,
-    borderRadius: BorderRadius.md,
-    alignItems: 'center',
+    backgroundColor: Colors.success, // Fondo verde del botón guardar
+    padding: Spacing.sm + 4, // Relleno interno del botón guardar
+    borderRadius: BorderRadius.md, // Esquinas redondeadas del botón guardar
+    alignItems: 'center', // Centra el texto del botón
   },
-  saveButtonText: { color: Colors.textOnPrimary, fontSize: 16, fontWeight: '600' },
+  saveButtonText: { color: Colors.textOnPrimary, fontSize: 16, fontWeight: '600' }, // Color del texto del botón guardar; tamaño; grosor seminegrita
   item: {
-    flexDirection: 'row',
-    backgroundColor: Colors.surface,
-    margin: Spacing.xs,
-    marginHorizontal: Spacing.md,
-    padding: Spacing.md,
-    borderRadius: BorderRadius.md,
-    alignItems: 'center',
+    flexDirection: 'row', // Distribuye información y acciones en fila
+    backgroundColor: Colors.surface, // Fondo de cada ítem de lugar
+    margin: Spacing.xs, // Margen exterior reducido
+    marginHorizontal: Spacing.md, // Margen horizontal estándar
+    padding: Spacing.md, // Relleno interno del ítem
+    borderRadius: BorderRadius.md, // Esquinas redondeadas del ítem
+    alignItems: 'center', // Centra verticalmente los hijos
     ...Shadow.sm,
   },
-  itemInactive: { opacity: 0.6 },
-  itemInfo: { flex: 1 },
-  itemNameRow: { flexDirection: 'row', alignItems: 'center' },
-  itemName: { fontSize: 16, fontWeight: '500', color: Colors.text },
+  itemInactive: { opacity: 0.6 }, // Opacidad reducida para lugares inactivos
+  itemInfo: { flex: 1 }, // Ocupa el espacio restante para nombre, tipo y coordenadas
+  itemNameRow: { flexDirection: 'row', alignItems: 'center' }, // Fila para nombre y punto de estado
+  itemName: { fontSize: 16, fontWeight: '500', color: Colors.text }, // Tamaño del nombre del lugar; grosor medio; color principal
   statusDot: {
-    width: 8,
-    height: 8,
-    borderRadius: 4,
-    marginLeft: Spacing.sm,
+    width: 8, // Ancho del punto indicador de estado
+    height: 8, // Alto del punto indicador de estado
+    borderRadius: 4, // Mitad del ancho/alto para círculo
+    marginLeft: Spacing.sm, // Separación izquierda respecto al nombre
   },
-  statusActive: { backgroundColor: Colors.success },
-  statusInactive: { backgroundColor: Colors.disabled },
-  itemTipo: { fontSize: 12, color: Colors.primary, textTransform: 'capitalize' },
-  itemCoords: { fontSize: 11, color: Colors.textLight, marginTop: 2 },
-  itemActions: { flexDirection: 'row', gap: Spacing.sm },
-  actionBtn: { padding: 4 },
-  editIcon: { fontSize: 16 },
-  toggleIcon: { fontSize: 16 },
-  deleteIcon: { fontSize: 16 },
-  empty: { alignItems: 'center', padding: Spacing.xxl },
-  emptyIcon: { fontSize: 48, marginBottom: Spacing.md },
-  emptyText: { fontSize: 16, color: Colors.textSecondary },
+  statusActive: { backgroundColor: Colors.success }, // Color verde del punto para lugar activo
+  statusInactive: { backgroundColor: Colors.disabled }, // Color gris del punto para lugar inactivo
+  itemTipo: { fontSize: 12, color: Colors.primary, textTransform: 'capitalize' }, // Tamaño del tipo de lugar; color primario; capitaliza
+  itemCoords: { fontSize: 11, color: Colors.textLight, marginTop: 2 }, // Tamaño de las coordenadas; color claro; separación superior
+  itemActions: { flexDirection: 'row', gap: Spacing.sm }, // Distribuye botones de acción en fila; espacio entre ellos
+  actionBtn: { padding: 4 }, // Relleno interno mínimo del botón de acción
+  editIcon: { fontSize: 16 }, // Tamaño del icono de editar
+  toggleIcon: { fontSize: 16 }, // Tamaño del icono de activar/desactivar
+  deleteIcon: { fontSize: 16 }, // Tamaño del icono de eliminar
+  empty: { alignItems: 'center', padding: Spacing.xxl }, // Centra el contenido del estado vacío; relleno grande
+  emptyIcon: { fontSize: 48, marginBottom: Spacing.md }, // Tamaño del icono de vacío; margen inferior
+  emptyText: { fontSize: 16, color: Colors.textSecondary }, // Tamaño del texto de vacío; color secundario
 });

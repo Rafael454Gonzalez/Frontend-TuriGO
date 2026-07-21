@@ -162,94 +162,94 @@ export const BibliotecaListScreen = ({ navigation }: any) => {
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: Colors.background },
-  loadingContainer: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: Colors.background },
-  loadingText: { fontSize: 14, color: Colors.textSecondary, marginTop: Spacing.md },
-  header: { padding: Spacing.md, paddingBottom: 0 },
+  container: { flex: 1, backgroundColor: Colors.background }, // Ocupa toda la pantalla; fondo del contenedor principal
+  loadingContainer: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: Colors.background }, // Centra el spinner; fondo de la pantalla de carga
+  loadingText: { fontSize: 14, color: Colors.textSecondary, marginTop: Spacing.md }, // Tamaño del texto de carga; color secundario; separación superior respecto al spinner
+  header: { padding: Spacing.md, paddingBottom: 0 }, // Relleno del encabezado con buscador; sin relleno inferior
   searchInput: {
-    borderWidth: 1,
-    borderColor: Colors.border,
-    borderRadius: BorderRadius.md,
-    padding: Spacing.sm + 4,
-    fontSize: 15,
-    color: Colors.text,
-    backgroundColor: Colors.surface,
+    borderWidth: 1, // Grosor del borde del campo de búsqueda
+    borderColor: Colors.border, // Color del borde del campo
+    borderRadius: BorderRadius.md, // Esquinas redondeadas del campo
+    padding: Spacing.sm + 4, // Relleno interno del campo
+    fontSize: 15, // Tamaño del texto de búsqueda
+    color: Colors.text, // Color del texto escrito
+    backgroundColor: Colors.surface, // Fondo del campo de búsqueda
   },
   filtersRow: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    padding: Spacing.sm,
-    gap: Spacing.xs,
+    flexDirection: 'row', // Distribuye los chips de filtro en fila
+    flexWrap: 'wrap', // Permite que los chips pasen a la siguiente fila
+    padding: Spacing.sm, // Relleno interno de la fila de filtros
+    gap: Spacing.xs, // Espacio mínimo entre chips
   },
   filterChip: {
-    paddingHorizontal: Spacing.md,
-    paddingVertical: Spacing.xs + 2,
-    borderRadius: BorderRadius.round,
-    borderWidth: 1,
-    borderColor: Colors.border,
-    backgroundColor: Colors.surface,
+    paddingHorizontal: Spacing.md, // Relleno horizontal del chip de filtro
+    paddingVertical: Spacing.xs + 2, // Relleno vertical del chip
+    borderRadius: BorderRadius.round, // Esquinas totalmente redondeadas (píldora)
+    borderWidth: 1, // Grosor del borde del chip
+    borderColor: Colors.border, // Color del borde del chip
+    backgroundColor: Colors.surface, // Fondo del chip no seleccionado
   },
   filterChipActive: {
-    backgroundColor: Colors.admin,
-    borderColor: Colors.admin,
+    backgroundColor: Colors.admin, // Fondo del chip de filtro activo
+    borderColor: Colors.admin, // Borde del chip de filtro activo
   },
-  filterChipText: { fontSize: 13, color: Colors.textSecondary },
-  filterChipTextActive: { color: Colors.textOnPrimary, fontWeight: '600' },
+  filterChipText: { fontSize: 13, color: Colors.textSecondary }, // Tamaño del texto del chip; color secundario
+  filterChipTextActive: { color: Colors.textOnPrimary, fontWeight: '600' }, // Color del texto del chip activo; grosor seminegrita
   grid: {
-    padding: Spacing.sm,
-    paddingBottom: Spacing.xxl + Spacing.xl,
+    padding: Spacing.sm, // Relleno interno de la cuadrícula
+    paddingBottom: Spacing.xxl + Spacing.xl, // Relleno inferior extra para no tapar el FAB
   },
   card: {
-    flex: 1,
-    backgroundColor: Colors.surface,
-    margin: Spacing.xs,
-    padding: Spacing.md,
-    borderRadius: BorderRadius.lg,
-    alignItems: 'center',
+    flex: 1, // Cada tarjeta ocupa el ancho disponible en la columna
+    backgroundColor: Colors.surface, // Fondo de cada tarjeta de recurso
+    margin: Spacing.xs, // Margen exterior entre tarjetas
+    padding: Spacing.md, // Relleno interno de la tarjeta
+    borderRadius: BorderRadius.lg, // Esquinas redondeadas de la tarjeta
+    alignItems: 'center', // Centra horizontalmente el contenido
     ...Shadow.sm,
-    maxWidth: '48%',
+    maxWidth: '48%', // Ancho máximo para dos columnas
   },
   cardName: {
-    fontSize: 14,
-    fontWeight: '500',
-    color: Colors.text,
-    marginTop: Spacing.sm,
-    textAlign: 'center',
+    fontSize: 14, // Tamaño del nombre del recurso
+    fontWeight: '500', // Grosor medio del nombre
+    color: Colors.text, // Color del nombre
+    marginTop: Spacing.sm, // Separación superior respecto a la previsualización
+    textAlign: 'center', // Alineación centrada del nombre
   },
   cardMeta: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    marginTop: Spacing.xs,
-    gap: Spacing.xs,
+    flexDirection: 'row', // Distribuye badge de tipo y punto de estado en fila
+    alignItems: 'center', // Centra verticalmente los metadatos
+    marginTop: Spacing.xs, // Separación superior respecto al nombre
+    gap: Spacing.xs, // Espacio entre badge y punto
   },
   tipoBadge: {
-    backgroundColor: Colors.primaryLight + '30',
-    paddingHorizontal: Spacing.sm,
-    paddingVertical: 2,
-    borderRadius: BorderRadius.sm,
+    backgroundColor: Colors.primaryLight + '30', // Fondo semitransparente del badge de tipo
+    paddingHorizontal: Spacing.sm, // Relleno horizontal del badge
+    paddingVertical: 2, // Relleno vertical mínimo del badge
+    borderRadius: BorderRadius.sm, // Esquinas ligeramente redondeadas del badge
   },
-  tipoBadgeText: { fontSize: 11, color: Colors.primaryDark, fontWeight: '500' },
+  tipoBadgeText: { fontSize: 11, color: Colors.primaryDark, fontWeight: '500' }, // Tamaño del texto del badge; color primario oscuro; grosor medio
   statusDot: {
-    width: 8,
-    height: 8,
-    borderRadius: 4,
+    width: 8, // Ancho del punto de estado
+    height: 8, // Alto del punto de estado
+    borderRadius: 4, // Mitad del ancho/alto para círculo
   },
-  active: { backgroundColor: Colors.success },
-  inactive: { backgroundColor: Colors.disabled },
-  empty: { alignItems: 'center', padding: Spacing.xxl },
-  emptyIcon: { fontSize: 48, marginBottom: Spacing.md },
-  emptyText: { fontSize: 16, color: Colors.textSecondary },
+  active: { backgroundColor: Colors.success }, // Color verde del punto para recurso activo
+  inactive: { backgroundColor: Colors.disabled }, // Color gris del punto para recurso inactivo
+  empty: { alignItems: 'center', padding: Spacing.xxl }, // Centra el contenido del estado vacío; relleno grande
+  emptyIcon: { fontSize: 48, marginBottom: Spacing.md }, // Tamaño del icono de vacío; margen inferior
+  emptyText: { fontSize: 16, color: Colors.textSecondary }, // Tamaño del texto de vacío; color secundario
   fab: {
-    position: 'absolute',
-    right: Spacing.lg,
-    bottom: Spacing.lg,
-    width: 56,
-    height: 56,
-    borderRadius: 28,
-    backgroundColor: Colors.admin,
-    justifyContent: 'center',
-    alignItems: 'center',
+    position: 'absolute', // Posiciona el FAB de forma absoluta sobre la pantalla
+    right: Spacing.lg, // Distancia desde el borde derecho
+    bottom: Spacing.lg, // Distancia desde el borde inferior
+    width: 56, // Ancho del botón flotante
+    height: 56, // Alto del botón flotante
+    borderRadius: 28, // Mitad del ancho/alto para círculo perfecto
+    backgroundColor: Colors.admin, // Fondo del botón flotante
+    justifyContent: 'center', // Centra verticalmente el símbolo +
+    alignItems: 'center', // Centra horizontalmente el símbolo +
     ...Shadow.lg,
   },
-  fabText: { fontSize: 28, color: Colors.textOnPrimary, lineHeight: 30 },
+  fabText: { fontSize: 28, color: Colors.textOnPrimary, lineHeight: 30 }, // Tamaño del símbolo +; color blanco; altura de línea para centrado vertical
 });

@@ -177,7 +177,7 @@ export const RegisterScreen = ({ navigation }: any) => {
   };
 
   return (
-    <PantallaConFondo fondoUrl={getBranding('fondo_login')?.url}>
+    <PantallaConFondo fondoUrl={getAbsoluteUrl(getBranding('fondo_login')?.url)}>
       <KeyboardAvoidingView
         style={styles.container}
         behavior={Platform.OS === 'ios' ? 'padding' : undefined}
@@ -376,81 +376,146 @@ export const RegisterScreen = ({ navigation }: any) => {
 };
 
 const styles = StyleSheet.create({
+  // Expansión del contenedor para ocupar toda la pantalla
   container: { flex: 1 },
+  // Permite scroll y añade relleno inferior
   scrollContent: { flexGrow: 1, paddingBottom: Spacing.xl },
+  // Centrado y espaciado del encabezado
   header: { alignItems: 'center', paddingTop: Spacing.xxl, paddingBottom: Spacing.md },
+  // Ancho, alto y margen inferior del logo
   logo: { width: 120, height: 120, marginBottom: Spacing.sm },
+  // Tamaño, color y peso de la fuente del subtítulo
   subtitle: { fontSize: 16, color: '#FFFFFF', marginTop: Spacing.xs, fontWeight: '600' },
   form: {
+    // Fondo semitransparente del formulario de registro
     backgroundColor: 'rgba(255,255,255,0.65)',
+    // Márgenes laterales del formulario
     marginHorizontal: Spacing.md,
+    // Esquinas redondeadas del formulario
     borderRadius: BorderRadius.xl,
+    // Relleno interno del formulario
     padding: Spacing.lg,
+    // Sombra del formulario
     ...Shadow.lg,
   },
+  // Tamaño, peso, color y margen inferior del título del formulario
   formTitle: { fontSize: 22, fontWeight: '700', color: Colors.text, marginBottom: Spacing.lg },
   errorBox: {
+    // Dirección horizontal para ícono y texto de error
     flexDirection: 'row',
+    // Centra verticalmente ícono y texto de error
     alignItems: 'center',
+    // Fondo del cuadro de error
     backgroundColor: '#FFEBEE',
+    // Relleno interno del cuadro de error
     padding: Spacing.sm + 2,
+    // Esquinas redondeadas del cuadro de error
     borderRadius: BorderRadius.md,
+    // Margen inferior del cuadro de error
     marginBottom: Spacing.md,
   },
+  // Tamaño del ícono de error
   errorIcon: { fontSize: 16, marginRight: Spacing.sm },
+  // Color, tamaño y expansión del texto de error
   errorText: { color: Colors.error, fontSize: 14, flex: 1 },
+  // Margen inferior de cada grupo de input
   inputGroup: { marginBottom: Spacing.md },
+  // Dirección horizontal de la fila de inputs
   row: { flexDirection: 'row', marginBottom: 0 },
+  // Tamaño, peso, color, mayúsculas y espaciado de la etiqueta
   label: { fontSize: 13, fontWeight: '600', color: Colors.textSecondary, marginBottom: Spacing.xs, textTransform: 'uppercase', letterSpacing: 0.5 },
   input: {
+    // Ancho del borde del input
     borderWidth: 1,
+    // Color del borde del input
     borderColor: Colors.border,
+    // Esquinas redondeadas del input
     borderRadius: BorderRadius.md,
+    // Relleno interno del input
     padding: Spacing.sm + 4,
+    // Tamaño de fuente del input
     fontSize: 16,
+    // Color del texto del input
     color: Colors.text,
+    // Fondo del input
     backgroundColor: Colors.background,
   },
+  // Color del borde cuando el input es válido
   inputSuccess: { borderColor: Colors.success },
+  // Color del borde cuando el input tiene error
   inputError: { borderColor: Colors.error },
+  // Posicionamiento relativo del contenedor de contraseña
   passwordContainer: { position: 'relative' },
+  // Espacio derecho para el botón de visibilidad
   passwordInput: { paddingRight: 50 },
+  // Posición absoluta del botón de mostrar/ocultar
   eyeButton: { position: 'absolute', right: 12, top: 12 },
+  // Tamaño del ícono del ojo
   eyeIcon: { fontSize: 20 },
   validationCard: {
+    // Fondo de la tarjeta de validación
     backgroundColor: '#F5F5F5',
+    // Esquinas redondeadas de la tarjeta de validación
     borderRadius: BorderRadius.md,
+    // Relleno interno de la tarjeta de validación
     padding: Spacing.sm,
+    // Margen superior de la tarjeta de validación
     marginTop: Spacing.sm,
   },
+  // Dirección y espaciado de cada elemento de verificación
   checkItem: { flexDirection: 'row', alignItems: 'center', marginVertical: 2 },
+  // Tamaño y margen del ícono de verificación
   checkIcon: { fontSize: 13, marginRight: Spacing.sm },
+  // Tamaño y color del texto de verificación
   checkText: { fontSize: 13, color: Colors.textSecondary },
+  // Color del texto cuando la verificación es exitosa
   checkTextPass: { color: Colors.success },
+  // Tamaño, color y margen del texto de coincidencia
   matchText: { fontSize: 13, color: Colors.success, marginTop: 4 },
+  // Tamaño, color y margen del texto de no coincidencia
   noMatchText: { fontSize: 13, color: Colors.error, marginTop: 4 },
   locationButton: {
+    // Dirección horizontal del botón de ubicación
     flexDirection: 'row',
+    // Centra verticalmente el contenido del botón de ubicación
     alignItems: 'center',
+    // Fondo del botón de ubicación
     backgroundColor: '#E3F2FD',
+    // Esquinas redondeadas del botón de ubicación
     borderRadius: BorderRadius.md,
+    // Relleno interno del botón de ubicación
     padding: Spacing.sm + 4,
+    // Margen inferior del botón de ubicación
     marginBottom: Spacing.md,
   },
+  // Fondo del botón cuando la ubicación está capturada
   locationButtonActive: { backgroundColor: '#E8F5E9' },
+  // Tamaño y margen del ícono de ubicación
   locationIcon: { fontSize: 16, marginRight: Spacing.sm },
+  // Tamaño, color y expansión del texto de ubicación
   locationText: { fontSize: 14, color: Colors.primary, flex: 1 },
+  // Color del texto cuando la ubicación está capturada
   locationTextActive: { color: Colors.success },
   button: {
+    // Color de fondo del botón de crear cuenta
     backgroundColor: Colors.primary,
+    // Esquinas redondeadas del botón de crear cuenta
     borderRadius: BorderRadius.lg,
+    // Relleno interno del botón de crear cuenta
     padding: Spacing.sm + 4,
+    // Centra el texto horizontalmente en el botón
     alignItems: 'center',
+    // Sombra del botón de crear cuenta
     ...Shadow.md,
   },
+  // Opacidad reducida cuando el botón está deshabilitado
   buttonDisabled: { opacity: 0.6 },
+  // Color, tamaño y peso del texto del botón de crear cuenta
   buttonText: { color: Colors.textOnPrimary, fontSize: 17, fontWeight: '700' },
+  // Centrado y espaciado del botón de enlace a login
   linkButton: { alignItems: 'center', marginTop: Spacing.lg, paddingVertical: Spacing.sm },
+  // Tamaño y color del texto del enlace
   linkText: { fontSize: 14, color: Colors.textSecondary },
+  // Color y peso del texto resaltado del enlace a login
   linkHighlight: { color: Colors.primary, fontWeight: '600' },
 });

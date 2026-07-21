@@ -9,8 +9,8 @@
  *   de administración.
  *
  * Responsabilidad:
- *   - Mostrar AuthNavigator (Login/Register) o MainNavigator
- *     (tabs) según isAuthenticated.
+ *   - Mostrar MainNavigator (tabs) siempre como pantalla
+ *     inicial. Login/Register son modales opcionales.
  *   - Anidar stacks de Home (con subpantallas de turismo),
  *     Favoritos y Perfil (con panel admin).
  *
@@ -29,10 +29,7 @@
  *     AdminSubcategoriasScreen, AdminLugaresScreen.
  *
  * APIs que consume:
- *   - useAuth (contexto) para isAuthenticated e isAdmin.
- *
- * Estados que administra:
- *   - isAuthenticated (vía AuthContext): decide flujo auth vs main.
+ *   - useAuth (contexto) para isAdmin (solo en MainNavigator).
  *
  * Acciones del usuario:
  *   - Navegar entre tabs y stacks mediante gestos y toques.
@@ -75,7 +72,6 @@ import { PersonalizacionScreen } from '../screens/Admin/Apariencia/Personalizaci
 
 const Stack = createNativeStackNavigator();
 const Tab = createBottomTabNavigator();
-const AuthStack = createNativeStackNavigator();
 const AdminStack = createNativeStackNavigator();
 
 const TabIcon = ({ label, focused }: { label: string; focused: boolean }) => {
@@ -93,12 +89,8 @@ const TabIcon = ({ label, focused }: { label: string; focused: boolean }) => {
   );
 };
 
-const AuthNavigator = () => (
-  <AuthStack.Navigator screenOptions={{ headerShown: false }}>
-    <AuthStack.Screen name="Login" component={LoginScreen} />
-    <AuthStack.Screen name="Register" component={RegisterScreen} />
-  </AuthStack.Navigator>
-);
+// Login y Register como modales accesibles desde cualquier pantalla
+// AuthStack removido: la autenticación ahora es opcional, no bloquea el inicio
 
 const AdminNavigator = () => (
   <AdminStack.Navigator screenOptions={{
@@ -182,15 +174,13 @@ const ProfileStackScreen = () => (
 );
 
 export const AppNavigator = () => {
-  const { isAuthenticated } = useAuth();
-
   return (
     <Stack.Navigator screenOptions={{ headerShown: false }}>
-      {isAuthenticated ? (
-        <Stack.Screen name="Main" component={MainNavigator} />
-      ) : (
-        <Stack.Screen name="Auth" component={AuthNavigator} />
-      )}
+      <Stack.Screen name="Main" component={MainNavigator} />
+      <Stack.Group screenOptions={{ presentation: 'modal' }}>
+        <Stack.Screen name="Login" component={LoginScreen} />
+        <Stack.Screen name="Register" component={RegisterScreen} />
+      </Stack.Group>
     </Stack.Navigator>
   );
 };

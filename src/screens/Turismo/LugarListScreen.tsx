@@ -173,7 +173,9 @@ export const LugarListScreen = ({ tipo, titulo, navigation }: Props) => {
 };
 
 const styles = StyleSheet.create({
+  // Contenedor principal que ocupa todo el espacio disponible con fondo de la app
   container: { flex: 1, backgroundColor: Colors.background },
+  // Campo de búsqueda con márgenes, fondo de superficie, bordes redondeados, relleno, tamaño de fuente, borde y sombra
   searchInput: {
     margin: Spacing.md,
     backgroundColor: Colors.surface,
@@ -184,7 +186,9 @@ const styles = StyleSheet.create({
     borderColor: Colors.border,
     ...Shadow.sm,
   },
+  // Contenedor de los chips de filtro con margen inferior
   chipsContainer: { marginBottom: Spacing.sm },
+  // Chip individual de filtro con relleno, bordes redondeados, fondo, margen izquierdo y borde
   chip: {
     paddingHorizontal: Spacing.md,
     paddingVertical: Spacing.sm,
@@ -194,11 +198,15 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: Colors.border,
   },
+  // Chip activo con fondo y borde del color primario
   chipActive: {
     backgroundColor: Colors.primary,
     borderColor: Colors.primary,
   },
+  // Texto del chip inactivo
   chipText: { fontSize: 14, color: Colors.textSecondary },
+  // Texto del chip activo con color sobre primario
   chipTextActive: { color: Colors.textOnPrimary },
+  // Espaciado inferior de la lista para evitar que el último elemento quede pegado al borde
   list: { paddingBottom: Spacing.lg },
 });

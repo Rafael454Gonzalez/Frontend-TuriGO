@@ -61,4 +61,20 @@ export const turismoApi = {
     const response = await apiClient.post<ApiResponse<Comentario>>(`/turismo/lugares/${lugarId}/comentarios`, data);
     return response.data;
   },
+
+  getRuta: async (origin: { lat: number; lng: number }, dest: { lat: number; lng: number }) => {
+    const response = await apiClient.get<ApiResponse<{
+      coordinates: number[][];
+      distance: number;
+      duration: number;
+    }>>('/turismo/ruta', {
+      params: {
+        origin_lat: origin.lat,
+        origin_lng: origin.lng,
+        dest_lat: dest.lat,
+        dest_lng: dest.lng,
+      },
+    });
+    return response.data;
+  },
 };

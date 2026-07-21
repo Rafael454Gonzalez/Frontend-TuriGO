@@ -24,7 +24,7 @@
  */
 import { Platform } from 'react-native';
 
-const HOST = Platform.OS === 'android' ? '172.30.103.40' : 'localhost';
+const HOST = Platform.OS === 'android' ? '192.168.0.100' : 'localhost';
 export const API_URL = `http://${HOST}:8000/api`;
 export const APP_NAME = 'TuriGo';
 export const DEFAULT_LAT = -0.9677;

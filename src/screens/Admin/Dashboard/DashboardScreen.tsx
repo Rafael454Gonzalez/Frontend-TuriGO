@@ -149,62 +149,62 @@ export const DashboardScreen = ({ navigation }: any) => {
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: Colors.background },
-  loadingContainer: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: Colors.background },
-  loadingText: { fontSize: 14, color: Colors.textSecondary, marginTop: Spacing.md },
+  container: { flex: 1, backgroundColor: Colors.background }, // Ocupa toda la pantalla; fondo del contenedor principal
+  loadingContainer: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: Colors.background }, // Centra el spinner; fondo de la pantalla de carga
+  loadingText: { fontSize: 14, color: Colors.textSecondary, marginTop: Spacing.md }, // Tamaño del texto de carga; color secundario; separación superior respecto al spinner
   header: {
-    backgroundColor: Colors.admin,
-    padding: Spacing.lg,
-    paddingTop: Spacing.xl,
-    alignItems: 'center',
+    backgroundColor: Colors.admin, // Fondo del encabezado del panel
+    padding: Spacing.lg, // Relleno interno general del encabezado
+    paddingTop: Spacing.xl, // Relleno superior extra del encabezado
+    alignItems: 'center', // Centra horizontalmente los hijos del encabezado
   },
-  headerIcon: { fontSize: 40, marginBottom: Spacing.sm },
-  headerTitle: { fontSize: 22, fontWeight: '700', color: Colors.textOnPrimary },
-  headerSub: { fontSize: 14, color: 'rgba(255,255,255,0.8)', marginTop: 4 },
-  statsGrid: { flexDirection: 'row', flexWrap: 'wrap', padding: Spacing.sm, marginTop: -Spacing.lg },
+  headerIcon: { fontSize: 40, marginBottom: Spacing.sm }, // Tamaño del icono del encabezado; margen inferior respecto al título
+  headerTitle: { fontSize: 22, fontWeight: '700', color: Colors.textOnPrimary }, // Tamaño del título del panel; grosor negrita; color sobre fondo admin
+  headerSub: { fontSize: 14, color: 'rgba(255,255,255,0.8)', marginTop: 4 }, // Tamaño del subtítulo; color blanco semitransparente; separación superior
+  statsGrid: { flexDirection: 'row', flexWrap: 'wrap', padding: Spacing.sm, marginTop: -Spacing.lg }, // Distribuye las tarjetas en fila; permite envolver a múltiples filas; relleno interno; desplazamiento negativo para superponer al encabezado
   statCard: {
-    backgroundColor: Colors.surface,
-    borderRadius: BorderRadius.xl,
-    padding: Spacing.md,
-    margin: Spacing.sm,
-    width: '45%',
-    alignItems: 'center',
+    backgroundColor: Colors.surface, // Fondo de cada tarjeta de estadística
+    borderRadius: BorderRadius.xl, // Esquinas redondeadas de la tarjeta
+    padding: Spacing.md, // Relleno interno de la tarjeta
+    margin: Spacing.sm, // Margen exterior entre tarjetas
+    width: '45%', // Ancho de cada tarjeta (dos por fila)
+    alignItems: 'center', // Centra horizontalmente el contenido de la tarjeta
     ...Shadow.md,
   },
   statIconWrap: {
-    width: 44,
-    height: 44,
-    borderRadius: 22,
-    justifyContent: 'center',
-    alignItems: 'center',
-    marginBottom: Spacing.sm,
+    width: 44, // Ancho del círculo contenedor del icono
+    height: 44, // Alto del círculo contenedor del icono
+    borderRadius: 22, // Mitad del ancho/alto para hacer un círculo perfecto
+    justifyContent: 'center', // Centra verticalmente el icono dentro del círculo
+    alignItems: 'center', // Centra horizontalmente el icono dentro del círculo
+    marginBottom: Spacing.sm, // Margen inferior entre el icono y el valor
   },
-  statIcon: { fontSize: 22 },
-  statValue: { fontSize: 28, fontWeight: 'bold', color: Colors.text },
-  statLabel: { fontSize: 12, color: Colors.textSecondary, marginTop: 2, textAlign: 'center' },
-  menuSection: { padding: Spacing.md },
-  sectionTitle: { fontSize: 18, fontWeight: '600', color: Colors.text, marginBottom: Spacing.md },
+  statIcon: { fontSize: 22 }, // Tamaño del icono de estadística
+  statValue: { fontSize: 28, fontWeight: 'bold', color: Colors.text }, // Tamaño del valor numérico; grosor negrita; color del texto principal
+  statLabel: { fontSize: 12, color: Colors.textSecondary, marginTop: 2, textAlign: 'center' }, // Tamaño de la etiqueta; color secundario; separación superior; alineación centrada
+  menuSection: { padding: Spacing.md }, // Relleno interno de la sección de menú de gestión
+  sectionTitle: { fontSize: 18, fontWeight: '600', color: Colors.text, marginBottom: Spacing.md }, // Tamaño del título "Gestión"; grosor seminegrita; color principal; margen inferior
   menuItem: {
-    backgroundColor: Colors.surface,
-    borderRadius: BorderRadius.xl,
-    padding: Spacing.md,
-    flexDirection: 'row',
-    alignItems: 'center',
-    borderLeftWidth: 4,
-    marginBottom: Spacing.sm,
+    backgroundColor: Colors.surface, // Fondo de cada elemento del menú
+    borderRadius: BorderRadius.xl, // Esquinas redondeadas del elemento
+    padding: Spacing.md, // Relleno interno del elemento
+    flexDirection: 'row', // Distribuye icono, texto y flecha en fila horizontal
+    alignItems: 'center', // Centra verticalmente los hijos
+    borderLeftWidth: 4, // Grosor de la barra lateral izquierda de color
+    marginBottom: Spacing.sm, // Margen inferior entre elementos del menú
     ...Shadow.sm,
   },
   menuIconWrap: {
-    width: 44,
-    height: 44,
-    borderRadius: 22,
-    justifyContent: 'center',
-    alignItems: 'center',
-    marginRight: Spacing.md,
+    width: 44, // Ancho del círculo contenedor del icono del menú
+    height: 44, // Alto del círculo contenedor del icono del menú
+    borderRadius: 22, // Mitad del ancho/alto para forma circular
+    justifyContent: 'center', // Centra verticalmente el icono
+    alignItems: 'center', // Centra horizontalmente el icono
+    marginRight: Spacing.md, // Margen derecho para separar del texto
   },
-  menuIcon: { fontSize: 22 },
-  menuInfo: { flex: 1 },
-  menuLabel: { fontSize: 16, fontWeight: '600', color: Colors.text },
-  menuDesc: { fontSize: 12, color: Colors.textSecondary, marginTop: 2 },
-  menuArrow: { fontSize: 24, color: Colors.textLight, fontWeight: '300' },
+  menuIcon: { fontSize: 22 }, // Tamaño del icono del menú
+  menuInfo: { flex: 1 }, // Ocupa el espacio restante para el texto del menú
+  menuLabel: { fontSize: 16, fontWeight: '600', color: Colors.text }, // Tamaño del nombre del ítem; grosor seminegrita; color principal
+  menuDesc: { fontSize: 12, color: Colors.textSecondary, marginTop: 2 }, // Tamaño de la descripción; color secundario; separación superior
+  menuArrow: { fontSize: 24, color: Colors.textLight, fontWeight: '300' }, // Tamaño de la flecha indicadora; color claro; grosor ligero
 });

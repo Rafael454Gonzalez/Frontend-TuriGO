@@ -76,7 +76,7 @@ export const FavoritesScreen = ({ navigation }: any) => {
   };
 
   if (!isAuthenticated) {
-    return <RequireLogin onLoginPress={() => navigation.navigate('Auth', { screen: 'Login' })} />;
+    return <RequireLogin onLoginPress={() => navigation.navigate('Login')} />;
   }
 
   if (lugares.length === 0) {
@@ -115,6 +115,8 @@ export const FavoritesScreen = ({ navigation }: any) => {
 };
 
 const styles = StyleSheet.create({
+  // Expansión y fondo del contenedor principal de Favoritos
   container: { flex: 1, backgroundColor: Colors.background },
+  // Relleno vertical de la lista de favoritos
   list: { paddingVertical: Spacing.sm },
 });

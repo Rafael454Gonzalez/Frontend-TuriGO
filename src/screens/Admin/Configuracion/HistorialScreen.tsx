@@ -127,67 +127,142 @@ export const HistorialScreen = ({ route }: any) => {
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: Colors.background },
-  centerContent: { flex: 1, justifyContent: 'center', alignItems: 'center', padding: Spacing.xxl },
-  list: { padding: Spacing.md },
-  card: {
-    backgroundColor: Colors.surface,
-    borderRadius: BorderRadius.lg,
+  container: {
+    // Ocupa todo el espacio vertical disponible
+    flex: 1,
+    // Color de fondo de la pantalla de historial
+    backgroundColor: Colors.background,
+  },
+  centerContent: {
+    // Ocupa todo el espacio disponible
+    flex: 1,
+    // Centra verticalmente el contenido
+    justifyContent: 'center',
+    // Centra horizontalmente el contenido
+    alignItems: 'center',
+    // Espaciado grande alrededor del contenido centrado
+    padding: Spacing.xxl,
+  },
+  list: {
+    // Espaciado interno de la lista
     padding: Spacing.md,
+  },
+  card: {
+    // Color de fondo de cada tarjeta de versión
+    backgroundColor: Colors.surface,
+    // Bordes redondeados de la tarjeta
+    borderRadius: BorderRadius.lg,
+    // Espaciado interno de la tarjeta
+    padding: Spacing.md,
+    // Margen inferior entre tarjetas
     marginBottom: Spacing.md,
+    // Sombra suave de la tarjeta
     ...Shadow.sm,
   },
   cardHeader: {
+    // Muestra versión y fecha en fila horizontal
     flexDirection: 'row',
+    // Empuja la fecha al extremo derecho
     justifyContent: 'space-between',
+    // Centra verticalmente versión y fecha
     alignItems: 'center',
+    // Margen inferior para separar del contenido
     marginBottom: Spacing.xs,
   },
   versionText: {
+    // Tamaño destacado del número de versión
     fontSize: 16,
+    // Grosor negrita para el número de versión
     fontWeight: '700',
+    // Color admin para resaltar la versión
     color: Colors.admin,
   },
   dateText: {
+    // Tamaño pequeño de la fecha
     fontSize: 12,
+    // Color claro para la fecha
     color: Colors.textLight,
   },
   changedBy: {
+    // Tamaño pequeño del autor del cambio
     fontSize: 12,
+    // Color secundario para el responsable
     color: Colors.textSecondary,
+    // Margen inferior para separar del detalle
     marginBottom: Spacing.sm,
   },
   valueRow: {
+    // Muestra valor anterior y nuevo en fila horizontal
     flexDirection: 'row',
+    // Centra verticalmente los valores y la flecha
     alignItems: 'center',
+    // Espacio entre los valores y la flecha
     gap: Spacing.sm,
+    // Margen inferior para separar del botón restaurar
     marginBottom: Spacing.md,
   },
   valueBox: {
+    // Cada caja de valor ocupa la mitad del espacio
     flex: 1,
+    // Color de fondo de la caja de valor
     backgroundColor: Colors.background,
+    // Bordes redondeados de la caja de valor
     borderRadius: BorderRadius.md,
+    // Espaciado interno de la caja de valor
     padding: Spacing.sm,
   },
   valueLabel: {
+    // Tamaño muy pequeño de la etiqueta del valor
     fontSize: 11,
+    // Color claro para la etiqueta "Valor anterior/nuevo"
     color: Colors.textLight,
+    // Margen inferior para separar etiqueta del contenido
     marginBottom: 2,
+    // Convierte la etiqueta a mayúsculas
     textTransform: 'uppercase',
   },
   valueText: {
+    // Tamaño del texto del valor JSON
     fontSize: 13,
+    // Color del contenido del valor
     color: Colors.text,
+    // Fuente monoespaciada para mostrar JSON
     fontFamily: Platform.OS === 'ios' ? 'Menlo' : 'monospace',
   },
-  arrow: { fontSize: 18, color: Colors.textLight },
+  arrow: {
+    // Tamaño de la flecha entre valor anterior y nuevo
+    fontSize: 18,
+    // Color claro de la flecha de transición
+    color: Colors.textLight,
+  },
   restoreBtn: {
+    // Fondo naranja semitransparente del botón restaurar
     backgroundColor: Colors.warning + '30',
+    // Espaciado interno del botón restaurar
     padding: Spacing.sm,
+    // Bordes redondeados del botón restaurar
     borderRadius: BorderRadius.md,
+    // Centra el texto del botón
     alignItems: 'center',
   },
-  restoreBtnText: { fontSize: 14, color: Colors.secondaryDark, fontWeight: '600' },
-  emptyIcon: { fontSize: 48, marginBottom: Spacing.md },
-  emptyText: { fontSize: 16, color: Colors.textSecondary },
+  restoreBtnText: {
+    // Tamaño del texto del botón restaurar
+    fontSize: 14,
+    // Color del texto del botón restaurar
+    color: Colors.secondaryDark,
+    // Grosor seminegrita del texto restaurar
+    fontWeight: '600',
+  },
+  emptyIcon: {
+    // Tamaño grande del icono de estado vacío
+    fontSize: 48,
+    // Margen inferior para separar icono del texto
+    marginBottom: Spacing.md,
+  },
+  emptyText: {
+    // Tamaño del mensaje de historial vacío
+    fontSize: 16,
+    // Color del texto cuando no hay historial
+    color: Colors.textSecondary,
+  },
 });

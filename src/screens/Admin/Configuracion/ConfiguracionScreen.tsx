@@ -309,86 +309,258 @@ export const ConfiguracionScreen = () => {
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: Colors.background },
+  container: {
+    // Ocupa todo el espacio vertical disponible
+    flex: 1,
+    // Color de fondo de la pantalla de configuración
+    backgroundColor: Colors.background,
+  },
   sectionBar: {
+    // Color de fondo de la barra de pestañas de secciones
     backgroundColor: Colors.surface,
+    // Línea inferior de la barra de secciones
     borderBottomWidth: 1,
+    // Color de la línea divisoria inferior
     borderBottomColor: Colors.divider,
   },
   sectionTab: {
+    // Espaciado horizontal interno de cada pestaña
     paddingHorizontal: Spacing.lg,
+    // Espaciado vertical interno de cada pestaña
     paddingVertical: Spacing.md,
+    // Ancho del borde inferior indicador de pestaña activa
     borderBottomWidth: 2,
+    // Borde inferior transparente por defecto
     borderBottomColor: 'transparent',
   },
   sectionTabActive: {
+    // Color del borde inferior cuando la pestaña está activa
     borderBottomColor: Colors.admin,
   },
-  sectionTabText: { fontSize: 14, color: Colors.textSecondary, fontWeight: '500' },
-  sectionTabTextActive: { color: Colors.admin, fontWeight: '600' },
-  centerContent: { flex: 1, justifyContent: 'center', alignItems: 'center', padding: Spacing.xxl },
-  content: { padding: Spacing.md, paddingBottom: Spacing.xxl },
-  emptyText: { fontSize: 16, color: Colors.textSecondary },
-  fieldCard: {
-    backgroundColor: Colors.surface,
-    borderRadius: BorderRadius.lg,
+  sectionTabText: {
+    // Tamaño del texto de las pestañas de sección
+    fontSize: 14,
+    // Color del texto de las pestañas no activas
+    color: Colors.textSecondary,
+    // Grosor mediano del texto de pestaña
+    fontWeight: '500',
+  },
+  sectionTabTextActive: {
+    // Color del texto de la pestaña activa
+    color: Colors.admin,
+    // Grosor seminegrita para la pestaña activa
+    fontWeight: '600',
+  },
+  centerContent: {
+    // Ocupa todo el espacio disponible
+    flex: 1,
+    // Centra verticalmente el contenido
+    justifyContent: 'center',
+    // Centra horizontalmente el contenido
+    alignItems: 'center',
+    // Espaciado grande alrededor del contenido centrado
+    padding: Spacing.xxl,
+  },
+  content: {
+    // Espaciado interno del contenido del scroll
     padding: Spacing.md,
+    // Espacio extra al final del scroll
+    paddingBottom: Spacing.xxl,
+  },
+  emptyText: {
+    // Tamaño del texto de estado vacío
+    fontSize: 16,
+    // Color del mensaje cuando no hay configuraciones
+    color: Colors.textSecondary,
+  },
+  fieldCard: {
+    // Color de fondo de cada tarjeta de campo
+    backgroundColor: Colors.surface,
+    // Bordes redondeados grandes de la tarjeta
+    borderRadius: BorderRadius.lg,
+    // Espaciado interno de la tarjeta
+    padding: Spacing.md,
+    // Margen inferior entre tarjetas
     marginBottom: Spacing.sm,
+    // Sombra suave alrededor de la tarjeta
     ...Shadow.sm,
   },
-  fieldLabel: { fontSize: 15, fontWeight: '600', color: Colors.text, marginBottom: 2 },
-  fieldTipo: { fontSize: 11, color: Colors.textLight, marginBottom: Spacing.sm, textTransform: 'uppercase' },
-  input: {
-    borderWidth: 1,
-    borderColor: Colors.border,
-    borderRadius: BorderRadius.md,
-    padding: Spacing.sm + 4,
+  fieldLabel: {
+    // Tamaño del texto del nombre del campo
     fontSize: 15,
+    // Grosor seminegrita de la etiqueta del campo
+    fontWeight: '600',
+    // Color del texto del nombre del campo
     color: Colors.text,
+    // Margen inferior para separar del tipo
+    marginBottom: 2,
+  },
+  fieldTipo: {
+    // Tamaño pequeño para el tipo del campo
+    fontSize: 11,
+    // Color claro para el texto del tipo
+    color: Colors.textLight,
+    // Margen inferior antes del input
+    marginBottom: Spacing.sm,
+    // Convierte el tipo a mayúsculas
+    textTransform: 'uppercase',
+  },
+  input: {
+    // Ancho del borde de los inputs
+    borderWidth: 1,
+    // Color del borde de los campos de texto
+    borderColor: Colors.border,
+    // Bordes redondeados de los inputs
+    borderRadius: BorderRadius.md,
+    // Espaciado interno de los inputs
+    padding: Spacing.sm + 4,
+    // Tamaño de la fuente en los inputs
+    fontSize: 15,
+    // Color del texto dentro de los inputs
+    color: Colors.text,
+    // Color de fondo de los inputs
     backgroundColor: Colors.background,
   },
   colorRow: {
+    // Muestra el círculo, texto y valor en fila horizontal
     flexDirection: 'row',
+    // Centra verticalmente los elementos del color
     alignItems: 'center',
+    // Espacio entre los elementos de la fila de color
     gap: Spacing.sm,
+    // Ancho del borde alrededor del selector de color
     borderWidth: 1,
+    // Color del borde del selector de color
     borderColor: Colors.border,
+    // Bordes redondeados del contenedor de color
     borderRadius: BorderRadius.md,
+    // Espaciado interno del contenedor de color
     padding: Spacing.sm + 4,
+    // Color de fondo del selector de color
     backgroundColor: Colors.background,
   },
-  colorDot: { width: 28, height: 28, borderRadius: 14, borderWidth: 1, borderColor: Colors.border },
-  colorInput: { flex: 1 },
-  colorValueText: { fontSize: 15, color: Colors.text, fontFamily: Platform.OS === 'ios' ? 'Menlo' : 'monospace' },
-  colorEditIcon: { fontSize: 16, color: Colors.textSecondary },
-  resourceBtn: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: Spacing.sm,
-    padding: Spacing.sm,
-    borderRadius: BorderRadius.md,
+  colorDot: {
+    // Ancho del círculo de muestra de color
+    width: 28,
+    // Alto del círculo de muestra de color
+    height: 28,
+    // Hace el círculo perfectamente redondo
+    borderRadius: 14,
+    // Borde alrededor del círculo de color
     borderWidth: 1,
+    // Color del borde del círculo de color
     borderColor: Colors.border,
+  },
+  colorInput: {
+    // Ocupa el espacio restante en la fila
+    flex: 1,
+  },
+  colorValueText: {
+    // Tamaño del texto del valor hexadecimal
+    fontSize: 15,
+    // Color del código hexadecimal mostrado
+    color: Colors.text,
+    // Fuente monoespaciada para el código de color
+    fontFamily: Platform.OS === 'ios' ? 'Menlo' : 'monospace',
+  },
+  colorEditIcon: {
+    // Tamaño del icono de lápiz para editar color
+    fontSize: 16,
+    // Color del icono de edición de color
+    color: Colors.textSecondary,
+  },
+  resourceBtn: {
+    // Muestra la vista previa y el nombre en fila horizontal
+    flexDirection: 'row',
+    // Centra verticalmente el recurso y el texto
+    alignItems: 'center',
+    // Espacio entre la previsualización y el nombre
+    gap: Spacing.sm,
+    // Espaciado interno del botón de recurso
+    padding: Spacing.sm,
+    // Bordes redondeados del botón de recurso
+    borderRadius: BorderRadius.md,
+    // Ancho del borde del selector de recurso
+    borderWidth: 1,
+    // Color del borde del selector de recurso
+    borderColor: Colors.border,
+    // Color de fondo del botón de selección de recurso
     backgroundColor: Colors.background,
   },
-  resourceBtnText: { fontSize: 14, color: Colors.text, flex: 1 },
-  jsonRow: { marginBottom: Spacing.sm },
-  jsonLabel: { fontSize: 12, fontWeight: '500', color: Colors.textSecondary, marginBottom: 2, textTransform: 'capitalize' },
+  resourceBtnText: {
+    // Tamaño del texto del nombre del recurso
+    fontSize: 14,
+    // Color del texto del recurso seleccionado
+    color: Colors.text,
+    // Ocupa el espacio sobrante para empujar el texto
+    flex: 1,
+  },
+  jsonRow: {
+    // Margen inferior entre filas de campos JSON
+    marginBottom: Spacing.sm,
+  },
+  jsonLabel: {
+    // Tamaño pequeño del sub-campo JSON
+    fontSize: 12,
+    // Grosor mediano de la etiqueta JSON
+    fontWeight: '500',
+    // Color de la etiqueta del sub-campo
+    color: Colors.textSecondary,
+    // Margen inferior para separar etiqueta del input
+    marginBottom: 2,
+    // Capitaliza la primera letra de cada sub-clave
+    textTransform: 'capitalize',
+  },
   updateJsonBtn: {
+    // Fondo semitransparente azul informativo
     backgroundColor: Colors.info + '20',
+    // Espaciado interno del botón JSON
     padding: Spacing.sm,
+    // Bordes redondeados del botón de JSON
     borderRadius: BorderRadius.md,
+    // Centra el texto del botón
     alignItems: 'center',
   },
-  updateJsonBtnText: { fontSize: 13, color: Colors.info, fontWeight: '500' },
-  jsonRawInput: { minHeight: 100, textAlignVertical: 'top', fontFamily: Platform.OS === 'ios' ? 'Menlo' : 'monospace', fontSize: 13 },
+  updateJsonBtnText: {
+    // Tamaño del texto del botón de editar JSON
+    fontSize: 13,
+    // Color azul informativo del texto JSON
+    color: Colors.info,
+    // Grosor mediano del texto del botón JSON
+    fontWeight: '500',
+  },
+  jsonRawInput: {
+    // Altura mínima del editor JSON en bruto
+    minHeight: 100,
+    // Ancla el texto en la parte superior
+    textAlignVertical: 'top',
+    // Fuente monoespaciada para código JSON
+    fontFamily: Platform.OS === 'ios' ? 'Menlo' : 'monospace',
+    // Tamaño de letra del editor JSON
+    fontSize: 13,
+  },
   saveBtn: {
+    // Color verde de fondo del botón de guardar
     backgroundColor: Colors.success,
+    // Espaciado interno generoso del botón
     padding: Spacing.sm + 6,
+    // Bordes grandes redondeados del botón
     borderRadius: BorderRadius.lg,
+    // Centra el texto horizontalmente
     alignItems: 'center',
+    // Margen superior para separar del último campo
     marginTop: Spacing.lg,
   },
-  saveBtnDisabled: { opacity: 0.7 },
-  saveBtnText: { color: Colors.textOnPrimary, fontSize: 16, fontWeight: '600' },
+  saveBtnDisabled: {
+    // Reduce opacidad cuando el botón está deshabilitado
+    opacity: 0.7,
+  },
+  saveBtnText: {
+    // Color del texto del botón de guardar
+    color: Colors.textOnPrimary,
+    // Tamaño de la fuente del botón de guardar
+    fontSize: 16,
+    // Grosor seminegrita del texto del botón
+    fontWeight: '600',
+  },
 });

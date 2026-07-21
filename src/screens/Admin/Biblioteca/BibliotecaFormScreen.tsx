@@ -301,76 +301,170 @@ export const BibliotecaFormScreen = ({ navigation, route }: any) => {
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: Colors.background },
-  content: { paddingBottom: Spacing.xxl },
-  loadingContainer: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: Colors.background },
-  previewSection: {
+  container: {
+    // Ocupa todo el espacio vertical disponible
+    flex: 1,
+    // Color de fondo de la pantalla completa
+    backgroundColor: Colors.background,
+  },
+  content: {
+    // Espacio extra al final para evitar que el contenido quede pegado al borde inferior
+    paddingBottom: Spacing.xxl,
+  },
+  loadingContainer: {
+    // Ocupa todo el espacio disponible
+    flex: 1,
+    // Centra verticalmente el indicador de carga
+    justifyContent: 'center',
+    // Centra horizontalmente el indicador de carga
     alignItems: 'center',
+    // Color de fondo mientras se carga
+    backgroundColor: Colors.background,
+  },
+  previewSection: {
+    // Centra horizontalmente los elementos de la vista previa
+    alignItems: 'center',
+    // Espaciado interno alrededor de la vista previa
     padding: Spacing.lg,
+    // Color de fondo del área de vista previa
     backgroundColor: Colors.surface,
+    // Margen inferior para separar de los campos del formulario
     marginBottom: Spacing.md,
   },
   uploadBtn: {
+    // Margen superior para separar el botón de la vista previa
     marginTop: Spacing.md,
+    // Color de fondo del botón de subir archivo
     backgroundColor: Colors.primary,
+    // Espaciado horizontal interno del botón
     paddingHorizontal: Spacing.lg,
+    // Espaciado vertical interno del botón
     paddingVertical: Spacing.sm,
+    // Bordes redondeados del botón de subida
     borderRadius: BorderRadius.md,
   },
-  uploadBtnText: { color: Colors.textOnPrimary, fontSize: 14, fontWeight: '600' },
+  uploadBtnText: {
+    // Color del texto del botón de subir archivo
+    color: Colors.textOnPrimary,
+    // Tamaño de la fuente del botón de subida
+    fontSize: 14,
+    // Grosor seminegrita del texto del botón
+    fontWeight: '600',
+  },
   form: {
+    // Espaciado interno del formulario
     padding: Spacing.md,
   },
   label: {
+    // Tamaño de la letra de las etiquetas del formulario
     fontSize: 14,
+    // Grosor mediano de las etiquetas
     fontWeight: '500',
+    // Color del texto de las etiquetas
     color: Colors.textSecondary,
+    // Margen inferior para separar la etiqueta del campo
     marginBottom: Spacing.xs,
+    // Margen superior para separar grupos de campos
     marginTop: Spacing.md,
   },
   input: {
+    // Ancho del borde de los campos de texto
     borderWidth: 1,
+    // Color del borde de los inputs
     borderColor: Colors.border,
+    // Bordes redondeados de los campos de texto
     borderRadius: BorderRadius.md,
+    // Espaciado interno horizontal/vertical del input
     padding: Spacing.sm + 4,
+    // Tamaño del texto dentro de los inputs
     fontSize: 15,
+    // Color del texto escrito en los inputs
     color: Colors.text,
+    // Color de fondo de los campos de texto
     backgroundColor: Colors.surface,
   },
-  textArea: { minHeight: 80, textAlignVertical: 'top' },
+  textArea: {
+    // Altura mínima para el área de texto multilínea
+    minHeight: 80,
+    // Alinea el texto en la parte superior del textarea
+    textAlignVertical: 'top',
+  },
   tipoGrid: {
+    // Muestra los chips de tipo en fila horizontal
     flexDirection: 'row',
+    // Permite que los chips salten a la siguiente línea si no caben
     flexWrap: 'wrap',
+    // Espacio entre cada chip de tipo
     gap: Spacing.xs,
   },
   tipoChip: {
+    // Espaciado horizontal interno de cada chip
     paddingHorizontal: Spacing.md,
+    // Espaciado vertical interno de cada chip
     paddingVertical: Spacing.xs + 2,
+    // Bordes completamente redondeados (forma de píldora)
     borderRadius: BorderRadius.round,
+    // Ancho del borde del chip
     borderWidth: 1,
+    // Color del borde del chip no seleccionado
     borderColor: Colors.border,
+    // Color de fondo del chip no seleccionado
     backgroundColor: Colors.surface,
   },
   tipoChipActive: {
+    // Color de fondo del chip seleccionado
     backgroundColor: Colors.admin,
+    // Color del borde del chip activo
     borderColor: Colors.admin,
   },
-  tipoText: { fontSize: 13, color: Colors.textSecondary },
-  tipoTextActive: { color: Colors.textOnPrimary, fontWeight: '600' },
+  tipoText: {
+    // Tamaño del texto dentro del chip de tipo
+    fontSize: 13,
+    // Color del texto del chip no seleccionado
+    color: Colors.textSecondary,
+  },
+  tipoTextActive: {
+    // Color del texto del chip activo
+    color: Colors.textOnPrimary,
+    // Grosor seminegrita para el chip activo
+    fontWeight: '600',
+  },
   row: {
+    // Coloca los campos de orden y activo en fila horizontal
     flexDirection: 'row',
+    // Espacio entre los dos campos de la fila
     gap: Spacing.md,
+    // Alinea verticalmente el switch con el campo de orden
     alignItems: 'center',
+    // Margen superior para separar esta fila del campo anterior
     marginTop: Spacing.md,
   },
-  halfField: { flex: 1 },
+  halfField: {
+    // Cada campo ocupa la mitad del ancho disponible
+    flex: 1,
+  },
   saveBtn: {
+    // Color verde de fondo del botón de guardar
     backgroundColor: Colors.success,
+    // Espaciado interno generoso del botón de guardar
     padding: Spacing.sm + 6,
+    // Bordes grandes y redondeados del botón de guardar
     borderRadius: BorderRadius.lg,
+    // Centra el texto horizontalmente en el botón
     alignItems: 'center',
+    // Margen superior para separar el botón del último campo
     marginTop: Spacing.lg,
   },
-  saveBtnDisabled: { opacity: 0.7 },
-  saveBtnText: { color: Colors.textOnPrimary, fontSize: 16, fontWeight: '600' },
+  saveBtnDisabled: {
+    // Reduce la opacidad cuando el botón está deshabilitado
+    opacity: 0.7,
+  },
+  saveBtnText: {
+    // Color del texto del botón de guardar
+    color: Colors.textOnPrimary,
+    // Tamaño de la fuente del botón de guardar
+    fontSize: 16,
+    // Grosor seminegrita del texto del botón
+    fontWeight: '600',
+  },
 });

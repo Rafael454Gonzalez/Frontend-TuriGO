@@ -109,51 +109,90 @@ export const ExploreScreen = ({ navigation }: any) => {
 };
 
 const styles = StyleSheet.create({
+  // Expansión y fondo del contenedor principal de Explore
   container: { flex: 1, backgroundColor: Colors.background },
+  // Centrado y fondo del contenedor de carga
   loadingContainer: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: Colors.background },
   header: {
+    // Fondo del encabezado de Explore
     backgroundColor: Colors.surface,
+    // Relleno interno del encabezado
     padding: Spacing.md,
+    // Relleno superior del encabezado
     paddingTop: Spacing.xxl,
+    // Ancho de la línea divisoria inferior
     borderBottomWidth: 1,
+    // Color de la línea divisoria inferior
     borderBottomColor: Colors.border,
   },
+  // Tamaño, peso, color, margen y alineación del título del encabezado
   headerTitle: { fontSize: 20, fontWeight: '700', color: Colors.text, marginBottom: Spacing.md, textAlign: 'center' },
+  // Dirección, espaciado y centrado de los chips de filtro
   filterChips: { flexDirection: 'row', gap: Spacing.xs, justifyContent: 'center' },
   filterChip: {
+    // Relleno horizontal del chip de filtro
     paddingHorizontal: Spacing.md,
+    // Relleno vertical del chip de filtro
     paddingVertical: Spacing.xs + 2,
+    // Esquinas redondeadas del chip de filtro
     borderRadius: BorderRadius.round,
+    // Ancho del borde del chip de filtro
     borderWidth: 1,
+    // Color del borde del chip de filtro
     borderColor: Colors.border,
   },
+  // Fondo y borde del chip de filtro activo
   filterChipActive: { backgroundColor: Colors.primary, borderColor: Colors.primary },
+  // Tamaño y color del texto del chip de filtro
   filterChipText: { fontSize: 13, color: Colors.textSecondary },
+  // Color y peso del texto del chip de filtro activo
   filterChipTextActive: { color: Colors.textOnPrimary, fontWeight: '600' },
+  // Relleno de la lista de lugares
   list: { padding: Spacing.md, paddingBottom: Spacing.xxl },
   card: {
+    // Fondo de la tarjeta de lugar
     backgroundColor: Colors.surface,
+    // Esquinas redondeadas de la tarjeta
     borderRadius: BorderRadius.xl,
+    // Relleno interno de la tarjeta
     padding: Spacing.md,
+    // Margen inferior entre tarjetas
     marginBottom: Spacing.sm,
+    // Dirección horizontal para nombre y rating
     flexDirection: 'row',
+    // Centra verticalmente el contenido de la tarjeta
     alignItems: 'center',
+    // Sombra de la tarjeta
     ...Shadow.sm,
   },
+  // Expansión del contenedor de información de la tarjeta
   cardInfo: { flex: 1 },
+  // Tamaño, peso y color del nombre del lugar
   cardName: { fontSize: 16, fontWeight: '600', color: Colors.text },
+  // Tamaño, color, margen y capitalización del tipo de lugar
   cardTipo: { fontSize: 12, color: Colors.primary, marginTop: 2, textTransform: 'capitalize' },
   cardRating: {
+    // Dirección horizontal del contenedor de rating
     flexDirection: 'row',
+    // Centra verticalmente el ícono y texto de rating
     alignItems: 'center',
+    // Fondo del contenedor de rating
     backgroundColor: '#FFF8E1',
+    // Relleno horizontal del contenedor de rating
     paddingHorizontal: Spacing.sm,
+    // Relleno vertical del contenedor de rating
     paddingVertical: 4,
+    // Esquinas redondeadas del contenedor de rating
     borderRadius: BorderRadius.sm,
   },
+  // Tamaño y margen del ícono de rating
   cardRatingIcon: { fontSize: 14, marginRight: 2 },
+  // Tamaño, peso y color del texto de rating
   cardRatingText: { fontSize: 14, fontWeight: '600', color: Colors.rating },
+  // Centrado y relleno del estado vacío
   empty: { alignItems: 'center', padding: Spacing.xxl },
+  // Tamaño y margen del ícono de estado vacío
   emptyIcon: { fontSize: 48, marginBottom: Spacing.md },
+  // Tamaño y color del texto de estado vacío
   emptyText: { fontSize: 16, color: Colors.textSecondary },
 });
